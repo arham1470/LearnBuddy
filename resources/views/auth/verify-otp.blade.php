@@ -49,30 +49,96 @@
                         get otp() {
                             return this.digits.join('');
                         },
+                        getInputs() {
+                            return Array.from(this.$refs.otpContainer ? this.$refs.otpContainer.querySelectorAll('input') : []);
+                        },
+                        focusInput(index) {
+                            const inputs = this.getInputs();
+                            if (inputs[index]) {
+                                inputs[index].focus();
+                                inputs[index].select();
+                            }
+                        },
                         handleInput(index, event) {
-                            const val = event.target.value.replace(/[^0-9]/g, '');
-                            this.digits[index] = val ? val.slice(-1) : '';
+                            const raw = event.target.value;
+                            const clean = raw.replace(/\D/g, '');
 
-                            if (this.digits[index] && index < 5) {
-                                this.$refs['input' + (index + 1)].focus();
+                            if (!clean) {
+                                this.digits[index] = '';
+                                event.target.value = '';
+                                return;
+                            }
+
+                            // If multiple digits entered (e.g. mobile autofill or paste into single box)
+                            if (clean.length > 2) {
+                                this.fillFrom(index, clean);
+                                return;
+                            }
+
+                            // Take the newest digit if user typed over an existing digit
+                            const val = clean.slice(-1);
+                            this.digits[index] = val;
+                            event.target.value = val;
+
+                            // Automatically advance cursor to next input box
+                            if (val && index < 5) {
+                                this.focusInput(index + 1);
                             }
                         },
                         handleKeyDown(index, event) {
-                            if (event.key === 'Backspace' && !this.digits[index] && index > 0) {
-                                this.$refs['input' + (index - 1)].focus();
+                            if (event.key === 'Backspace') {
+                                // If current box is empty and user hits backspace, move to and clear previous box
+                                if (!event.target.value && index > 0) {
+                                    event.preventDefault();
+                                    this.digits[index - 1] = '';
+                                    const inputs = this.getInputs();
+                                    if (inputs[index - 1]) {
+                                        inputs[index - 1].value = '';
+                                    }
+                                    this.focusInput(index - 1);
+                                }
+                            } else if (event.key === 'ArrowLeft' && index > 0) {
+                                event.preventDefault();
+                                this.focusInput(index - 1);
+                            } else if (event.key === 'ArrowRight' && index < 5) {
+                                event.preventDefault();
+                                this.focusInput(index + 1);
                             }
                         },
                         handlePaste(event) {
                             event.preventDefault();
-                            const pasteData = (event.clipboardData || window.clipboardData).getData('text').trim().replace(/[^0-9]/g, '');
+                            const pasteData = (event.clipboardData || window.clipboardData).getData('text').trim().replace(/\D/g, '');
                             if (!pasteData) return;
+                            this.fillFrom(0, pasteData);
+                        },
+                        fillFrom(startIndex, text) {
+                            const clean = text.replace(/\D/g, '');
+                            if (!clean) return;
+
+                            const start = clean.length >= 6 ? 0 : startIndex;
+                            const inputs = this.getInputs();
+
                             for (let i = 0; i < 6; i++) {
-                                this.digits[i] = pasteData[i] || '';
+                                if (i >= start && (i - start) < clean.length) {
+                                    const char = clean[i - start];
+                                    this.digits[i] = char;
+                                    if (inputs[i]) inputs[i].value = char;
+                                } else if (clean.length >= 6) {
+                                    this.digits[i] = '';
+                                    if (inputs[i]) inputs[i].value = '';
+                                }
                             }
-                            const nextIndex = Math.min(pasteData.length, 5);
-                            this.$refs['input' + nextIndex].focus();
+
+                            const nextIndex = Math.min(start + clean.length, 5);
+                            this.focusInput(nextIndex);
+                        },
+                        init() {
+                            this.$nextTick(() => {
+                                this.focusInput(0);
+                            });
                         }
                     }"
+                    @submit="if (otp.length !== 6) $event.preventDefault()"
                     class="space-y-6"
                 >
                     @csrf
@@ -81,29 +147,33 @@
                     <input type="hidden" name="otp" :value="otp">
 
                     <div>
-                        <label class="block text-center text-xs font-bold text-neutral-700 uppercase tracking-wider mb-4">
+                        <label class="block text-center text-xs font-bold text-neutral-700 uppercase tracking-wider">
                             6-Digit Security Code
                         </label>
+                    </div>
 
-                        <!-- 6-digit visual boxes -->
-                        <div class="flex items-center justify-center gap-2 sm:gap-3" @paste="handlePaste($event)">
-                            <template x-for="(digit, i) in 6" :key="i">
-                                <input
-                                    :x-ref="'input' + i"
-                                    type="text"
-                                    inputmode="numeric"
-                                    pattern="[0-9]*"
-                                    maxlength="1"
-                                    :value="digits[i]"
-                                    @input="handleInput(i, $event)"
-                                    @keydown="handleKeyDown(i, $event)"
-                                    autofocus="i === 0"
-                                    class="w-11 h-14 sm:w-13 sm:h-16 text-center text-xl sm:text-2xl font-black rounded-2xl border-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lb-orange focus-visible:border-transparent cursor-pointer"
-                                    :class="digits[i] ? 'border-lb-orange bg-orange-50/40 text-lb-black' : 'border-neutral-200 bg-neutral-50/40 text-neutral-800'"
-                                    autocomplete="off"
-                                >
-                            </template>
-                        </div>
+                    <!-- 6-digit visual boxes -->
+                    <div
+                        x-ref="otpContainer"
+                        class="flex items-center justify-center gap-2 sm:gap-3"
+                        @paste="handlePaste($event)"
+                    >
+                        @foreach (range(0, 5) as $i)
+                            <input
+                                type="text"
+                                inputmode="numeric"
+                                pattern="[0-9]*"
+                                maxlength="{{ $i === 0 ? '6' : '2' }}"
+                                :value="digits[{{ $i }}]"
+                                @input="handleInput({{ $i }}, $event)"
+                                @keydown="handleKeyDown({{ $i }}, $event)"
+                                @focus="$event.target.select()"
+                                @click="$event.target.select()"
+                                class="w-11 h-14 sm:w-13 sm:h-16 text-center text-xl sm:text-2xl font-black rounded-2xl border-2 transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lb-orange focus-visible:border-transparent cursor-pointer"
+                                :class="digits[{{ $i }}] ? 'border-lb-orange bg-orange-50/40 text-lb-black' : 'border-neutral-200 bg-neutral-50/40 text-neutral-800'"
+                                autocomplete="{{ $i === 0 ? 'one-time-code' : 'off' }}"
+                            >
+                        @endforeach
                     </div>
 
                     <button

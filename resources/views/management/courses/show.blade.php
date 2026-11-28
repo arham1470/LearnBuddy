@@ -550,13 +550,17 @@
                             <div class="border border-neutral-200 rounded-2xl overflow-hidden" x-data="{ open: true }">
                                 <!-- Section Header -->
                                 <div class="bg-neutral-50 px-5 py-3.5 flex items-center justify-between cursor-pointer select-none" @click="open = !open">
-                                    <div class="flex items-center gap-3">
-                                        <i class="fas" :class="open ? 'fa-chevron-down' : 'fa-chevron-right'" class="text-xs text-neutral-400"></i>
-                                        <div>
-                                            <span class="text-xs font-bold text-neutral-500 uppercase tracking-wider">Module {{ $index + 1 }}:</span>
-                                            <h3 class="text-sm font-bold text-neutral-900 inline ml-1">{{ $section->clean_title }}</h3>
+                                    <div class="flex items-center gap-3 min-w-0 flex-1 pr-4">
+                                        <div class="w-4 shrink-0 flex items-center justify-center text-neutral-400">
+                                            <i class="fas text-xs transition-transform duration-200" :class="open ? 'fa-chevron-down text-lb-orange' : 'fa-chevron-right'"></i>
+                                        </div>
+                                        <div class="min-w-0 flex-1">
+                                            <div class="flex items-center gap-1.5 min-w-0">
+                                                <span class="text-xs font-bold text-neutral-500 uppercase tracking-wider shrink-0 whitespace-nowrap">Module {{ $index + 1 }}:</span>
+                                                <h3 class="text-sm font-bold text-neutral-900 truncate min-w-0" title="{{ $section->clean_title }}">{{ $section->clean_title }}</h3>
+                                            </div>
                                             @if ($section->description)
-                                                <p class="text-[11px] text-neutral-500 mt-0.5">{{ $section->description }}</p>
+                                                <p class="text-[11px] text-neutral-500 mt-0.5 truncate">{{ $section->description }}</p>
                                             @endif
                                         </div>
                                     </div>

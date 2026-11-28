@@ -371,10 +371,12 @@
                                             class="w-full bg-neutral-50 px-4 sm:px-5 py-3 sm:py-3.5 flex items-center justify-between text-left cursor-pointer hover:bg-neutral-100/80 transition"
                                         >
                                             <div class="flex items-center gap-2.5 sm:gap-3 flex-1 min-w-0 pr-3 sm:pr-4">
-                                                <i class="fas text-xs text-neutral-400 shrink-0 transition-transform duration-200" :class="open ? 'fa-chevron-down text-lb-orange' : 'fa-chevron-right'"></i>
-                                                <div class="min-w-0 flex-1">
-                                                    <span class="text-[11px] font-bold text-neutral-500 uppercase tracking-wider mr-1.5 whitespace-nowrap">Module {{ $index + 1 }}:</span>
-                                                    <h3 class="text-xs sm:text-[13px] font-bold text-neutral-900 inline leading-snug">{{ $cleanTitle }}</h3>
+                                                <div class="w-4 shrink-0 flex items-center justify-center text-neutral-400">
+                                                    <i class="fas text-xs transition-transform duration-200" :class="open ? 'fa-chevron-down text-lb-orange' : 'fa-chevron-right'"></i>
+                                                </div>
+                                                <div class="min-w-0 flex-1 flex items-center gap-1.5 sm:gap-2">
+                                                    <span class="text-[11px] font-bold text-neutral-500 uppercase tracking-wider shrink-0 whitespace-nowrap">Module {{ $index + 1 }}:</span>
+                                                    <h3 class="text-xs sm:text-[13px] font-bold text-neutral-900 truncate min-w-0 leading-snug" title="{{ $cleanTitle }}">{{ $cleanTitle }}</h3>
                                                 </div>
                                             </div>
 
@@ -941,7 +943,7 @@
                 <!-- RIGHT STICKY SIDEBAR (4 Cols) -->
                 <div class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
                     <!-- Pricing & Enrollment Box -->
-                    <div class="bg-white rounded-3xl border border-neutral-200/80 shadow-lb-md p-6 space-y-5">
+                    <div class="bg-white rounded-3xl border border-neutral-200/80 shadow-lb-md p-5 sm:p-6 space-y-5">
                         <!-- Preview Thumbnail -->
                         <div class="relative h-48 rounded-2xl bg-gradient-to-tr from-neutral-900 to-neutral-800 overflow-hidden shadow-sm">
                             @if ($course->thumbnail_url)
@@ -1014,10 +1016,10 @@
                                             as="a"
                                             href="{{ route('checkout.show', $course) }}"
                                             variant="primary"
-                                            size="lg"
-                                            class="w-full text-center font-bold"
+                                            class="w-full text-center !py-3 sm:!py-3.5 !px-4 shadow-lb-sm hover:shadow-md"
                                         >
-                                            Enroll / Checkout &bull; {{ $course->formattedPriceRange() }}
+                                            <span class="block text-sm sm:text-base font-bold leading-tight">Enroll / Checkout</span>
+                                            <span class="block text-xs font-semibold text-orange-100 leading-tight mt-0.5">{{ $course->formattedPriceRange() }}</span>
                                         </x-button>
                                         <p class="text-[11px] text-neutral-500 text-center">
                                             Select your delivery mode, campus batch &amp; pay securely via PayHere.
