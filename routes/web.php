@@ -73,8 +73,6 @@ Route::post('/become-instructor', [InstructorApplicationController::class, 'stor
 Route::get('/certificates/verify/{hash}', [CertificateController::class, 'verify'])->name('certificates.verify');
 Route::get('/certificates/verify', [CertificateController::class, 'search'])->name('certificates.search');
 
-Route::view('/design-system', 'design-system')->name('design-system');
-
 // Public Storage Asset Fallback (Ensures uploaded course media displays across local Windows/XAMPP environments)
 Route::get('/storage/{path}', function (string $path) {
     $fullPath = storage_path('app/public/'.$path);

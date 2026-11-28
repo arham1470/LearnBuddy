@@ -22,18 +22,11 @@ class DesignSystemTest extends TestCase
         $response->assertSee('Colombo Central Campus');
     }
 
-    public function test_design_system_page_renders_successfully(): void
+    public function test_design_system_page_is_not_found(): void
     {
         $response = $this->get('/design-system');
 
-        $response->assertStatus(200);
-        $response->assertSee('Design System');
-        $response->assertSee('Component Library');
-        $response->assertSee('#FF5F00');
-        $response->assertSee('#FFF0E6');
-        $response->assertSee('#14B8A6');
-        $response->assertSee('Reusable Button Components');
-        $response->assertSee('Alpine.js Interactive Modals');
+        $response->assertNotFound();
     }
 
     public function test_mobile_navigation_markup_is_present(): void

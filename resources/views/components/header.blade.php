@@ -61,12 +61,6 @@
             >
                 Teach on LearnBuddy
             </a>
-            <a
-                href="{{ url('/design-system') }}"
-                class="transition-colors hover:text-lb-orange whitespace-nowrap {{ request()->is('design-system') ? 'text-lb-orange font-semibold' : 'hidden xl:inline-block text-neutral-400 hover:text-neutral-600 text-xs uppercase tracking-wider' }}"
-            >
-                Design System
-            </a>
         </nav>
 
         <!-- Right Action Controls -->
@@ -612,14 +606,6 @@
                             <span>Teach on LearnBuddy</span>
                         </span>
                         <i class="fas fa-chevron-right text-xs opacity-50" aria-hidden="true"></i>
-                    </a>
-                    <a
-                        href="{{ url('/design-system') }}"
-                        @click="mobileNavOpen = false"
-                        class="flex items-center justify-between min-h-[44px] px-3 py-2.5 rounded-xl text-base font-medium transition {{ request()->is('design-system') ? 'bg-orange-50 text-lb-orange' : 'text-neutral-600 hover:bg-neutral-50' }}"
-                    >
-                        <span>Design System Tokens</span>
-                        <span class="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded-full bg-neutral-100 text-neutral-600">Dev</span>
                     </a>
 
                     @auth
