@@ -219,20 +219,27 @@
             @endif
 
             <!-- Logged-in Instructor Already Approved Notice -->
-            @if ($user && $user->isInstructor() && $user->isApproved())
+            @if ($user && ($user->isInstructor() || $user->isAdmin()) && $user->isApproved())
                 <div class="p-8 rounded-3xl bg-[#FFF9F5] border border-orange-200 text-center space-y-4">
                     <div class="w-14 h-14 rounded-2xl bg-orange-100 text-[#FF5F00] flex items-center justify-center text-2xl mx-auto">
                         <i class="fas fa-chalkboard-teacher"></i>
                     </div>
-                    <h3 class="text-xl font-bold text-[#0A0A0A]">You Are an Active Instructor!</h3>
+                    <h3 class="text-xl font-bold text-[#0A0A0A]">
+                        {{ $user->isAdmin() ? 'You Are a System Administrator!' : 'You Are an Active Instructor!' }}
+                    </h3>
                     <p class="text-xs sm:text-sm text-neutral-600 max-w-md mx-auto">
                         Your account has full instructor privileges. You can build new courses, schedule live classes, and manage student batches right now.
                     </p>
-                    <div class="pt-2">
-                        <a href="{{ route('courses.create') }}"
+                    <div class="pt-2 flex flex-wrap items-center justify-center gap-3">
+                        <a href="{{ $user->isAdmin() ? route('admin.courses.create') : route('management.courses.create') }}"
                            class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#FF5F00] hover:bg-[#e65500] text-white font-bold text-sm shadow-md shadow-orange-500/25 transition">
                             <i class="fas fa-plus-circle text-xs"></i>
                             <span>Create a New Course</span>
+                        </a>
+                        <a href="{{ $user->isAdmin() ? route('admin.dashboard') : route('management.courses.index') }}"
+                           class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-white hover:bg-neutral-50 text-neutral-800 font-semibold text-sm border border-neutral-200 shadow-xs hover:border-neutral-300 transition">
+                            <i class="fas fa-chalkboard text-xs text-neutral-500"></i>
+                            <span>{{ $user->isAdmin() ? 'Admin Dashboard' : 'Instructor Studio' }}</span>
                         </a>
                     </div>
                 </div>
@@ -245,7 +252,7 @@
                     </div>
                     <h3 class="text-xl font-bold text-[#0A0A0A]">Your Application is Under Review</h3>
                     <p class="text-xs sm:text-sm text-neutral-600 max-w-md mx-auto">
-                        We received your instructor application on <strong>{{ $existingApplication->created_at->format('M d, Y') }}</strong>. Our team is currently vetting your credentials. You will receive an email once approved!
+                        We received your instructor application on <strong>{{ $existingApplication->created_at ? $existingApplication->created_at->format('M d, Y') : now()->format('M d, Y') }}</strong>. Our team is currently vetting your credentials. You will receive an email once approved!
                     </p>
                     <div class="p-4 rounded-2xl bg-white border border-amber-200/60 max-w-sm mx-auto text-left text-xs space-y-1">
                         <p class="text-neutral-500 font-semibold uppercase text-[10px]">Submitted Headline</p>

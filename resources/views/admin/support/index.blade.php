@@ -262,7 +262,7 @@
                         @endif
 
                         <!-- Reply via Gmail Box -->
-                        <div class="p-5 rounded-2xl bg-white border border-[#E5E5E5] shadow-xs space-y-4" x-data="{ replyText: '{{ addslashes($msg->admin_reply ?? '') }}' }">
+                        <div class="p-5 rounded-2xl bg-white border border-[#E5E5E5] shadow-xs space-y-4" x-data="{ replyText: @js($msg->admin_reply ?? '') }">
                             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#E5E5E5] pb-3">
                                 <div class="flex items-center gap-2">
                                     <div class="w-7 h-7 rounded-lg bg-orange-100 text-[#FF5F00] flex items-center justify-center text-xs">
