@@ -1,4 +1,4 @@
-<x-layouts.public :title="$course->title . ' · LearnBuddy'">
+<x-layouts.public :title="$course->title . ' · NCIIT CAMPUS'">
     @php
         $primaryInstructor = $course->primaryInstructor();
         $rating = $course->averageRating();
@@ -446,7 +446,7 @@
                                         </div>
 
                                         <p class="text-xs text-neutral-500 leading-relaxed">
-                                            {{ $inst->bio ?: 'Certified technology educator and industry practitioner on LearnBuddy Sri Lanka.' }}
+                                            {{ $inst->bio ?: 'Certified technology educator and industry practitioner on NCIIT CAMPUS Sri Lanka.' }}
                                         </p>
 
                                         @if ($inst->city || $inst->province)
@@ -810,7 +810,7 @@
                                         <!-- Action Strip -->
                                         <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                                             <p class="text-[11px] text-neutral-500 leading-tight">
-                                                By submitting, you agree to LearnBuddy's community guidelines. Honest, constructive reviews help our entire student community.
+                                                By submitting, you agree to NCIIT CAMPUS's community guidelines. Honest, constructive reviews help our entire student community.
                                             </p>
 
                                             <button

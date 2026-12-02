@@ -1,4 +1,4 @@
-<x-layouts.public title="Batch Console - {{ $batch->batch_code }} - LearnBuddy" description="Batch management console: timetables, sessions, student enrollments, attendance and audit logs.">
+<x-layouts.public title="Batch Console - {{ $batch->batch_code }} - NCIIT CAMPUS" description="Batch management console: timetables, sessions, student enrollments, attendance and audit logs.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-6xl mx-auto space-y-8">
             <!-- Breadcrumbs -->

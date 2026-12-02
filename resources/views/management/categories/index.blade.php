@@ -1,4 +1,4 @@
-<x-layouts.public title="Course Categories - LearnBuddy" description="Manage course categories and taxonomies.">
+<x-layouts.public title="Course Categories - NCIIT CAMPUS" description="Manage course categories and taxonomies.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-5xl mx-auto space-y-8">
             <!-- Breadcrumbs -->
@@ -13,7 +13,7 @@
                 <div>
                     <h1 class="text-3xl font-extrabold text-lb-black tracking-tight">Course Categories</h1>
                     <p class="text-sm text-neutral-600 mt-1">
-                        Taxonomy for grouping and filtering courses across LearnBuddy.
+                        Taxonomy for grouping and filtering courses across NCIIT CAMPUS.
                     </p>
                 </div>
 

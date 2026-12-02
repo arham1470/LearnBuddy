@@ -27,7 +27,7 @@ class SendEmailOtpMail extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: "Your LearnBuddy Verification Code: {$this->otpCode}",
+            subject: "Your NCIIT CAMPUS Verification Code: {$this->otpCode}",
         );
     }
 

@@ -27,7 +27,7 @@ class AdminPanelProvider extends PanelProvider
             ->id('admin')
             ->path('admin')
             ->login()
-            ->brandName('LearnBuddy')
+            ->brandName('NCIIT CAMPUS')
             ->brandLogo(fn () => asset('images/logo.png'))
             ->brandLogoHeight('2.25rem')
             ->colors([
@@ -37,7 +37,7 @@ class AdminPanelProvider extends PanelProvider
                     200 => '#fed7aa',
                     300 => '#fdba74',
                     400 => '#fb923c',
-                    500 => '#FF5F00', // LearnBuddy Master Brand Orange
+                    500 => '#FF5F00', // NCIIT CAMPUS Master Brand Orange
                     600 => '#ea580c',
                     700 => '#c2410c',
                     800 => '#9a3412',

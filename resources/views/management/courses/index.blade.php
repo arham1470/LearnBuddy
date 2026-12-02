@@ -1,4 +1,4 @@
-<x-layouts.public title="Course Management - LearnBuddy" description="Manage curriculum, publication status, delivery modes, and batches.">
+<x-layouts.public title="Course Management - NCIIT CAMPUS" description="Manage curriculum, publication status, delivery modes, and batches.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60" x-data>
         <div class="max-w-7xl mx-auto">
             <!-- Breadcrumbs / Scope Indicator -->

@@ -1,4 +1,4 @@
-<x-layouts.public title="Add Campus Location - LearnBuddy" description="Configure a new Sri Lankan physical learning facility.">
+<x-layouts.public title="Add Campus Location - NCIIT CAMPUS" description="Configure a new Sri Lankan physical learning facility.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-3xl mx-auto space-y-6">
             <!-- Breadcrumbs -->

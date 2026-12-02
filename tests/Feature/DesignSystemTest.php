@@ -14,7 +14,7 @@ class DesignSystemTest extends TestCase
         $response = $this->get('/');
 
         $response->assertStatus(200);
-        $response->assertSee('LearnBuddy');
+        $response->assertSee('NCIIT CAMPUS');
         $response->assertSee('Skip to main content');
         $response->assertSee('Explore Our Courses');
         $response->assertSee('Top Categories');

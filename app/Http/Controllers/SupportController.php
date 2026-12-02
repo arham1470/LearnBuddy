@@ -48,7 +48,7 @@ class SupportController extends Controller
             'ip_address' => $request->ip(),
         ]);
 
-        $successMessage = __('Thank you for contacting LearnBuddy Support! Your ticket #:id has been submitted. Our team will review your message and reply directly to your email address.', ['id' => $supportMessage->id]);
+        $successMessage = __('Thank you for contacting NCIIT CAMPUS Support! Your ticket #:id has been submitted. Our team will review your message and reply directly to your email address.', ['id' => $supportMessage->id]);
 
         if ($request->wantsJson() || $request->ajax()) {
             return response()->json([

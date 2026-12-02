@@ -1,4 +1,4 @@
-<x-layouts.public title="Log In - LearnBuddy" description="Sign in to your LearnBuddy account to continue your learning journey.">
+<x-layouts.public title="Log In - NCIIT CAMPUS" description="Sign in to your NCIIT CAMPUS account to continue your learning journey.">
     @php
         $isPendingApproval = session('account_pending_approval') ||
             ($errors->has('email') && str_contains($errors->first('email'), 'awaiting administrator approval'));
@@ -270,7 +270,7 @@
                             Account Deactivated
                         </h2>
                         <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed max-w-sm mx-auto">
-                            Your account has been deactivated. Please contact LearnBuddy support for assistance.
+                            Your account has been deactivated. Please contact NCIIT CAMPUS support for assistance.
                         </p>
                     </div>
 

@@ -1,4 +1,4 @@
-<x-layouts.public :title="'Official Certificate: ' . $certificate->course->title . ' · LearnBuddy'">
+<x-layouts.public :title="'Official Certificate: ' . $certificate->course->title . ' · NCIIT CAMPUS'">
     <!-- PRINT STYLES (A4 LANDSCAPE SPECIFICATION) -->
     <style>
         @page {
@@ -333,7 +333,7 @@
                             <div class="relative w-22 h-22 sm:w-24 sm:h-24 rounded-full border-4 border-amber-500 bg-amber-50/70 flex flex-col items-center justify-center text-amber-700 shadow-inner">
                                 <i class="fas fa-certificate text-2xl sm:text-3xl text-amber-600"></i>
                                 <span class="text-[7px] font-black uppercase tracking-widest mt-1 text-center leading-tight">
-                                    LearnBuddy<br>Verified
+                                    NCIIT CAMPUS<br>Verified
                                 </span>
                             </div>
                         </div>

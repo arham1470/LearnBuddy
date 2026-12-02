@@ -49,7 +49,7 @@ class CourseAnnouncementNotification extends Notification implements ShouldQueue
             ->line("### {$this->announcement->title}")
             ->line($this->announcement->content)
             ->action('View Course Announcements', route('courses.announcements.index', $course))
-            ->line('Keep up with your course updates on LearnBuddy.');
+            ->line('Keep up with your course updates on NCIIT CAMPUS.');
     }
 
     public function toArray(object $notifiable): array

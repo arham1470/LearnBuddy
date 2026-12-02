@@ -27,7 +27,7 @@ class AuthTest extends TestCase
         $response = $this->get('/register');
 
         $response->assertStatus(200);
-        $response->assertSee('Create your LearnBuddy account');
+        $response->assertSee('Create your NCIIT CAMPUS account');
     }
 
     public function test_new_users_can_register_with_valid_sri_lankan_phone(): void

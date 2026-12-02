@@ -12,7 +12,7 @@ class SystemSettingSeeder extends Seeder
         $defaults = [
             [
                 'key' => 'site_name',
-                'value' => 'LearnBuddy LMS Sri Lanka',
+                'value' => 'NCIIT CAMPUS LMS Sri Lanka',
                 'group' => 'general',
                 'type' => 'string',
                 'label' => 'Platform Name',
@@ -60,7 +60,7 @@ class SystemSettingSeeder extends Seeder
             ],
             [
                 'key' => 'invoice_company_name',
-                'value' => 'LearnBuddy Academy (Pvt) Ltd',
+                'value' => 'NCIIT CAMPUS Academy (Pvt) Ltd',
                 'group' => 'billing',
                 'type' => 'string',
                 'label' => 'Billing Legal Entity',

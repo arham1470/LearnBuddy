@@ -44,7 +44,7 @@ class LiveClassReminderNotification extends Notification implements ShouldQueue
         $joinUrl = route('courses.live-classes.join', [$this->liveClass->course, $this->liveClass]);
 
         return (new MailMessage)
-            ->subject("Live Class Reminder: {$this->liveClass->title} · LearnBuddy")
+            ->subject("Live Class Reminder: {$this->liveClass->title} · NCIIT CAMPUS")
             ->greeting("Hello, {$notifiable->name}!")
             ->line("Reminder: Your interactive live class **{$this->liveClass->title}** for **{$this->liveClass->course->title}** starts in {$this->minutesBefore} minutes.")
             ->line("Scheduled Start Time: **{$timeColombo} (Asia/Colombo)**")

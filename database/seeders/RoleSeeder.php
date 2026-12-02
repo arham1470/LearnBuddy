@@ -16,7 +16,7 @@ class RoleSeeder extends Seeder
         // 1. Create Core System Roles
         $admin = Role::firstOrCreate(['name' => 'admin'], [
             'display_name' => 'Administrator',
-            'description' => 'Full administrative access and system management across LearnBuddy Sri Lanka.',
+            'description' => 'Full administrative access and system management across NCIIT CAMPUS Sri Lanka.',
         ]);
 
         $instructor = Role::firstOrCreate(['name' => 'instructor'], [

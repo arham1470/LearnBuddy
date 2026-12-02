@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your LearnBuddy Verification Code</title>
+    <title>Your NCIIT CAMPUS Verification Code</title>
     <style>
         body {
             margin: 0;
@@ -146,7 +146,7 @@
                     <div class="content">
                         <h1 class="greeting">Hello, {{ $user->name }}!</h1>
                         <p class="text">
-                            Thank you for creating an account on <strong>LearnBuddy</strong>. To ensure the security of your account and complete your registration, please verify your email address using the one-time verification code below:
+                            Thank you for creating an account on <strong>NCIIT CAMPUS</strong>. To ensure the security of your account and complete your registration, please verify your email address using the one-time verification code below:
                         </p>
 
                         <!-- OTP Box -->
@@ -158,18 +158,18 @@
 
                         <div class="info-card">
                             <strong>What happens next?</strong><br>
-                            Once you enter this verification code, your email will be confirmed and your registration will be submitted to the LearnBuddy administrative team for approval. You will receive an email immediately once an administrator activates your account.
+                            Once you enter this verification code, your email will be confirmed and your registration will be submitted to the NCIIT CAMPUS administrative team for approval. You will receive an email immediately once an administrator activates your account.
                         </div>
 
                         <p class="text" style="font-size: 13px; color: #718096; margin-bottom: 0;">
-                            <strong>Security Notice:</strong> Never share this code with anyone. LearnBuddy support staff will never ask for your verification code. If you did not request this verification, please ignore this email.
+                            <strong>Security Notice:</strong> Never share this code with anyone. NCIIT CAMPUS support staff will never ask for your verification code. If you did not request this verification, please ignore this email.
                         </p>
                     </div>
 
                     <!-- Footer -->
                     <div class="footer">
                         <p style="margin: 0 0 6px;">
-                            &copy; {{ date('Y') }} LearnBuddy Sri Lanka. All rights reserved.
+                            &copy; {{ date('Y') }} NCIIT CAMPUS Sri Lanka. All rights reserved.
                         </p>
                         <p style="margin: 0;">
                             Empowering modern learners across Sri Lanka &bull; <a href="mailto:support@learnbuddy.lk" style="color: #FF5E00; text-decoration: none;">support@learnbuddy.lk</a>

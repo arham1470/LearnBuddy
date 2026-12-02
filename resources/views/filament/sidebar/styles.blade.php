@@ -1,6 +1,6 @@
 <style>
     /* ============================================================
-       LearnBuddy — Outer Admin Shell & Dark Modern Sidebar (#1A1A1A)
+       NCIIT CAMPUS — Outer Admin Shell & Dark Modern Sidebar (#1A1A1A)
        Filament v5 Custom Design System
        ============================================================ */
 

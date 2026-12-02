@@ -1,4 +1,4 @@
-<x-layouts.public title="Course Catalogue · LearnBuddy Sri Lanka">
+<x-layouts.public title="Course Catalogue · NCIIT CAMPUS Sri Lanka">
 @php
     $currentCategory = $categories->firstWhere('slug', request('category'));
     $selectedCategoryName = $currentCategory ? $currentCategory->name : 'All Categories';

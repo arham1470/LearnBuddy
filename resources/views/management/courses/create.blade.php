@@ -1,4 +1,4 @@
-<x-layouts.public title="Create Course - LearnBuddy" description="Author and configure a new course draft.">
+<x-layouts.public title="Create Course - NCIIT CAMPUS" description="Author and configure a new course draft.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-4xl mx-auto">
             <!-- Breadcrumbs -->
@@ -279,7 +279,7 @@
                             <span>4. Multi-Delivery Modes & Independent Pricing (LKR)</span>
                         </h2>
                         <p class="text-xs text-neutral-500 mt-1">
-                            LearnBuddy allows a single course record to offer Online, Physical Classroom, or Both delivery options with independent prices and capacity rules.
+                            NCIIT CAMPUS allows a single course record to offer Online, Physical Classroom, or Both delivery options with independent prices and capacity rules.
                         </p>
                     </div>
 

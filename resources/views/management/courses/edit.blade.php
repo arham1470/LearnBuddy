@@ -1,4 +1,4 @@
-<x-layouts.public title="Edit {{ $course->title }} - LearnBuddy" description="Edit course curriculum, settings, and delivery options.">
+<x-layouts.public title="Edit {{ $course->title }} - NCIIT CAMPUS" description="Edit course curriculum, settings, and delivery options.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-4xl mx-auto">
             <!-- Breadcrumbs -->

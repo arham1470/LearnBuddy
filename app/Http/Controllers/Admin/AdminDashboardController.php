@@ -20,7 +20,7 @@ use Throwable;
 class AdminDashboardController extends Controller
 {
     /**
-     * Display the LearnBuddy Super Admin Dashboard.
+     * Display the NCIIT CAMPUS Super Admin Dashboard.
      */
     public function index(Request $request): View
     {

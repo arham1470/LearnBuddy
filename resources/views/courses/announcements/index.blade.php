@@ -1,4 +1,4 @@
-<x-layouts.public :title="'Announcements: ' . $course->title . ' · LearnBuddy'">
+<x-layouts.public :title="'Announcements: ' . $course->title . ' · NCIIT CAMPUS'">
     <!-- HEADER -->
     <section class="bg-lb-peach pt-8 sm:pt-12 pb-10 sm:pb-14 rounded-b-[32px] sm:rounded-b-[48px] border-b border-orange-100">
         <div class="max-w-[1000px] mx-auto px-4 sm:px-6">

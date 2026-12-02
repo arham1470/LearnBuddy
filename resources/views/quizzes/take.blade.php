@@ -1,4 +1,4 @@
-<x-layouts.public title="Taking Quiz: {{ $quiz->title }} - LearnBuddy" description="Active quiz attempt question interface.">
+<x-layouts.public title="Taking Quiz: {{ $quiz->title }} - NCIIT CAMPUS" description="Active quiz attempt question interface.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-3xl mx-auto space-y-6">
             <!-- Quiz Attempt Header Bar -->

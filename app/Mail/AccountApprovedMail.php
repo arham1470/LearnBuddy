@@ -26,7 +26,7 @@ class AccountApprovedMail extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Account Approved! Welcome to LearnBuddy Sri Lanka',
+            subject: 'Account Approved! Welcome to NCIIT CAMPUS Sri Lanka',
         );
     }
 

@@ -1,4 +1,4 @@
-<x-layouts.public title="Create Account - LearnBuddy" description="Join LearnBuddy to start exploring courses, batches, and live classes across Sri Lanka.">
+<x-layouts.public title="Create Account - NCIIT CAMPUS" description="Join NCIIT CAMPUS to start exploring courses, batches, and live classes across Sri Lanka.">
     <section class="min-h-[calc(100vh-140px)] flex items-center justify-center py-6 sm:py-10 px-4 sm:px-6 lg:px-8 bg-neutral-50/50">
         <div class="w-full max-w-3xl lg:max-w-4xl">
             <!-- Brand & Heading -->
@@ -6,7 +6,7 @@
                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-100 text-lb-orange text-xs font-semibold tracking-wide uppercase mb-2">
                     <i class="fas fa-graduation-cap text-xs" aria-hidden="true"></i> Start Learning Today
                 </div>
-                <h1 class="text-2xl sm:text-3xl font-extrabold text-lb-black tracking-tight">Create your LearnBuddy account</h1>
+                <h1 class="text-2xl sm:text-3xl font-extrabold text-lb-black tracking-tight">Create your NCIIT CAMPUS account</h1>
                 <p class="mt-1.5 text-xs sm:text-sm text-neutral-600">
                     Already have an account?
                     <a href="{{ route('login') }}" class="font-semibold text-lb-orange hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lb-orange rounded">Sign in here</a>
@@ -224,7 +224,7 @@
                                     class="w-4 h-4 mt-0.5 rounded border-neutral-300 text-lb-orange focus:ring-lb-orange cursor-pointer"
                                 >
                                 <span>
-                                    I agree to the <a href="#" class="font-semibold text-lb-orange hover:underline">Terms</a> and <a href="#" class="font-semibold text-lb-orange hover:underline">Privacy Policy</a> of LearnBuddy Sri Lanka.
+                                    I agree to the <a href="#" class="font-semibold text-lb-orange hover:underline">Terms</a> and <a href="#" class="font-semibold text-lb-orange hover:underline">Privacy Policy</a> of NCIIT CAMPUS Sri Lanka.
                                 </span>
                             </label>
                             <p x-show="errors.terms" x-cloak class="mt-1 text-xs text-rose-600 font-medium" x-text="errors.terms"></p>

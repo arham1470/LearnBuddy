@@ -119,7 +119,7 @@ return [
 
     'from' => [
         'address' => env('MAILJET_SENDER_EMAIL', env('MAIL_FROM_ADDRESS', 'arhamaca@teacher.semar.edu.pl')),
-        'name' => env('MAILJET_SENDER_NAME', env('MAIL_FROM_NAME', env('APP_NAME', 'LearnBuddy'))),
+        'name' => env('MAILJET_SENDER_NAME', env('MAIL_FROM_NAME', env('APP_NAME', 'NCIIT CAMPUS'))),
     ],
 
 ];

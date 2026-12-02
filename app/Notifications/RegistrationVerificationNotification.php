@@ -28,12 +28,12 @@ class RegistrationVerificationNotification extends Notification implements Shoul
         $verificationUrl = $this->verificationUrl($notifiable);
 
         return (new MailMessage)
-            ->subject('Verify Your Email Address · LearnBuddy Sri Lanka')
+            ->subject('Verify Your Email Address · NCIIT CAMPUS Sri Lanka')
             ->greeting("Welcome, {$notifiable->name}!")
-            ->line('Welcome to LearnBuddy! Please verify your email address to activate your full student access.')
+            ->line('Welcome to NCIIT CAMPUS! Please verify your email address to activate your full student access.')
             ->action('Verify Email Address', $verificationUrl)
             ->line('This verification link will expire in 60 minutes.')
-            ->line('If you did not create a LearnBuddy account, no further action is required.');
+            ->line('If you did not create a NCIIT CAMPUS account, no further action is required.');
     }
 
     public function toArray(object $notifiable): array
@@ -41,7 +41,7 @@ class RegistrationVerificationNotification extends Notification implements Shoul
         return [
             'type' => 'registration_verification',
             'title' => 'Verify Your Email Address',
-            'body' => 'Welcome to LearnBuddy! Please verify your email to unlock all features.',
+            'body' => 'Welcome to NCIIT CAMPUS! Please verify your email to unlock all features.',
             'icon' => 'fas fa-envelope',
             'action_url' => route('verification.notice'),
             'metadata' => [

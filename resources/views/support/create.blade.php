@@ -1,4 +1,4 @@
-<x-layouts.public title="Contact Support · LearnBuddy" description="Get in touch with the LearnBuddy support team. We're here to assist with account access, billing, courses, and technical inquiries.">
+<x-layouts.public title="Contact Support · NCIIT CAMPUS" description="Get in touch with the NCIIT CAMPUS support team. We're here to assist with account access, billing, courses, and technical inquiries.">
     <!-- HERO HEADER -->
     <section class="bg-lb-peach pt-8 sm:pt-12 pb-12 sm:pb-16 rounded-b-[32px] sm:rounded-b-[48px] border-b border-orange-100">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center space-y-4">
@@ -9,7 +9,7 @@
             </nav>
 
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-100 text-lb-orange text-xs font-bold tracking-wide uppercase shadow-2xs">
-                <i class="fas fa-headset text-xs" aria-hidden="true"></i> LearnBuddy Help Desk
+                <i class="fas fa-headset text-xs" aria-hidden="true"></i> NCIIT CAMPUS Help Desk
             </div>
 
             <h1 class="text-3xl sm:text-4xl font-extrabold text-lb-black tracking-tight">

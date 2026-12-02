@@ -1,6 +1,6 @@
 <style>
     /* ============================================================
-       LearnBuddy — Topbar Design System
+       NCIIT CAMPUS — Topbar Design System
        ============================================================ */
 
     .fi-topbar-ctn {
@@ -115,7 +115,7 @@
         display: block !important;
     }
 
-    /* Hide topbar logo image because sidebar holds official LearnBuddy brand */
+    /* Hide topbar logo image because sidebar holds official NCIIT CAMPUS brand */
     .fi-topbar .fi-logo,
     .fi-topbar img.fi-logo {
         display: none !important;

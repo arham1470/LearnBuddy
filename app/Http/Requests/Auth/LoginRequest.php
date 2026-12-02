@@ -104,7 +104,7 @@ class LoginRequest extends FormRequest
             $this->session()->flash('account_deactivated', true);
 
             throw ValidationException::withMessages([
-                'email' => __('Your account has been deactivated. Please contact LearnBuddy support.'),
+                'email' => __('Your account has been deactivated. Please contact NCIIT CAMPUS support.'),
             ]);
         }
 

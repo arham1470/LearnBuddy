@@ -1,4 +1,4 @@
-<x-layouts.public title="Host Console - {{ $liveClass->title }} - LearnBuddy" description="Host management console for live video classes.">
+<x-layouts.public title="Host Console - {{ $liveClass->title }} - NCIIT CAMPUS" description="Host management console for live video classes.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-5xl mx-auto space-y-6">
             <!-- Breadcrumbs -->

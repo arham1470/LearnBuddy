@@ -61,7 +61,7 @@
                 </form>
 
                 <p class="text-[11px] text-neutral-400">
-                    LearnBuddy never handles or stores credit/debit card numbers or CVV codes.
+                    NCIIT CAMPUS never handles or stores credit/debit card numbers or CVV codes.
                 </p>
             </div>
         </div>

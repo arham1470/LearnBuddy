@@ -132,7 +132,7 @@
                 <span class="text-xs font-semibold text-neutral-800 truncate">{{ $instructor->name }}</span>
             </a>
         @else
-            <span class="text-xs text-neutral-400 truncate flex-1">LearnBuddy Faculty</span>
+            <span class="text-xs text-neutral-400 truncate flex-1">NCIIT CAMPUS Faculty</span>
         @endif
 
         <div class="text-right shrink-0">

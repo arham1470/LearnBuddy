@@ -44,7 +44,7 @@
                             <span class="text-2xl font-black text-lb-black tracking-tight">Learn<span class="text-lb-orange">Buddy</span></span>
                         </div>
                         <p class="text-xs text-neutral-500 leading-relaxed">
-                            LearnBuddy Education (Pvt) Ltd<br>
+                            NCIIT CAMPUS Education (Pvt) Ltd<br>
                             Colombo, Sri Lanka<br>
                             support@learnbuddy.lk &bull; +94 11 200 0000
                         </p>
@@ -152,10 +152,10 @@
                 <div class="border-t border-neutral-100 pt-6 text-[11px] text-neutral-500 space-y-1">
                     <p class="font-semibold text-neutral-700">Security & Authentication Notice:</p>
                     <p>
-                        This is an official computer-generated receipt issued by LearnBuddy Sri Lanka. Payments are processed through Central Bank of Sri Lanka (CBSL) authorized IPG operators under PSD Direction No. 1 of 2018.
+                        This is an official computer-generated receipt issued by NCIIT CAMPUS Sri Lanka. Payments are processed through Central Bank of Sri Lanka (CBSL) authorized IPG operators under PSD Direction No. 1 of 2018.
                     </p>
                     <p class="pt-1 text-neutral-400">
-                        Thank you for learning with LearnBuddy! For questions regarding this receipt, please contact support@learnbuddy.lk quoting your Order Reference {{ $order->order_number }}.
+                        Thank you for learning with NCIIT CAMPUS! For questions regarding this receipt, please contact support@learnbuddy.lk quoting your Order Reference {{ $order->order_number }}.
                     </p>
                 </div>
             </div>

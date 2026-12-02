@@ -130,7 +130,7 @@ class InstructorApplicationController extends Controller
             'sample_video_url' => ['nullable', 'url', 'max:500'],
             'terms' => ['accepted'],
         ], [
-            'terms.accepted' => 'You must agree to the LearnBuddy Instructor Terms & Conditions.',
+            'terms.accepted' => 'You must agree to the NCIIT CAMPUS Instructor Terms & Conditions.',
         ]);
 
         $normalizedPhone = SriLankanPhone::normalize($validated['phone']);

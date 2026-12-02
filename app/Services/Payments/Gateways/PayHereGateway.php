@@ -52,7 +52,7 @@ class PayHereGateway implements PaymentGatewayInterface
             'cancel_url' => $this->config['cancel_url'] ?? route('checkout.cancel', $order),
             'notify_url' => $this->config['notify_url'] ?? route('webhooks.payhere'),
             'order_id' => $order->order_number,
-            'items' => $order->course->title ?? 'LearnBuddy Course Enrolment',
+            'items' => $order->course->title ?? 'NCIIT CAMPUS Course Enrolment',
             'currency' => $currency,
             'amount' => $formattedAmount,
             'first_name' => $firstName,

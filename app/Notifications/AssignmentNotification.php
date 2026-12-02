@@ -49,7 +49,7 @@ class AssignmentNotification extends Notification implements ShouldQueue
             $maxPoints = $this->assignment->max_points ?? 100;
 
             $mail = (new MailMessage)
-                ->subject("Assignment Graded: {$this->assignment->title} · LearnBuddy")
+                ->subject("Assignment Graded: {$this->assignment->title} · NCIIT CAMPUS")
                 ->greeting("Hello, {$notifiable->name}!")
                 ->line("Your submission for **{$this->assignment->title}** in **{$course->title}** has been reviewed by your lecturer.")
                 ->line("Score: **{$pointsAwarded} / {$maxPoints} points**");
@@ -66,7 +66,7 @@ class AssignmentNotification extends Notification implements ShouldQueue
             : 'No deadline';
 
         return (new MailMessage)
-            ->subject("New Assignment: {$this->assignment->title} · LearnBuddy")
+            ->subject("New Assignment: {$this->assignment->title} · NCIIT CAMPUS")
             ->greeting("Hello, {$notifiable->name}!")
             ->line("A new assignment **{$this->assignment->title}** was published in **{$course->title}**.")
             ->line("Due Date: **{$dueFormatted} (Asia/Colombo)**")

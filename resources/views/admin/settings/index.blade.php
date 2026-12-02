@@ -16,7 +16,7 @@
     <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
         <div class="lb-card p-5">
             <div class="text-[0.8125rem] font-semibold text-[#6B6B6B]">Platform Version</div>
-            <div class="text-xl font-extrabold text-[#0A0A0A] mt-1">LearnBuddy v2.0 Enterprise</div>
+            <div class="text-xl font-extrabold text-[#0A0A0A] mt-1">NCIIT CAMPUS v2.0 Enterprise</div>
             <div class="text-xs text-emerald-600 font-semibold mt-2 flex items-center gap-1.5">
                 <span class="w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span> System Up to Date
             </div>

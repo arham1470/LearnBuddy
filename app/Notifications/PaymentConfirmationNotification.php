@@ -42,7 +42,7 @@ class PaymentConfirmationNotification extends Notification implements ShouldQueu
     public function toMail(object $notifiable): MailMessage
     {
         return (new MailMessage)
-            ->subject("Payment Receipt: {$this->order->formattedAmount()} · LearnBuddy")
+            ->subject("Payment Receipt: {$this->order->formattedAmount()} · NCIIT CAMPUS")
             ->greeting("Hello, {$notifiable->name}!")
             ->line("We have received your payment of **{$this->order->formattedAmount()}** for **{$this->order->course->title}**.")
             ->line("Order Number: **{$this->order->order_number}**")

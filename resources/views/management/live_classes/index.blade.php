@@ -1,4 +1,4 @@
-<x-layouts.public title="Live Classes - {{ $course->title }} - LearnBuddy" description="Manage interactive live video classes, scheduling, and student access.">
+<x-layouts.public title="Live Classes - {{ $course->title }} - NCIIT CAMPUS" description="Manage interactive live video classes, scheduling, and student access.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-6xl mx-auto space-y-6">
             <!-- Breadcrumbs -->

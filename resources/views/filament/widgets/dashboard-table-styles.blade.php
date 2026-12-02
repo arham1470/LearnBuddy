@@ -1,6 +1,6 @@
 <style>
 /* ============================================================
-   LearnBuddy Dashboard – Master Head CSS & Design System
+   NCIIT CAMPUS Dashboard – Master Head CSS & Design System
    Injected into HEAD_END for immediate, uncompromised rendering
    ============================================================ */
 

@@ -1,4 +1,4 @@
-<x-layouts.public :title="'Checkout: ' . $course->title . ' · LearnBuddy'">
+<x-layouts.public :title="'Checkout: ' . $course->title . ' · NCIIT CAMPUS'">
 @php
     $activeGateway = config('payments.default', 'stripe');
     $gatewayLabel = match($activeGateway) {
@@ -532,7 +532,7 @@
                             <div class="text-[11px] text-neutral-500 space-y-1">
                                 <p class="flex items-start gap-1.5">
                                     <i class="fas fa-shield-alt text-emerald-600 mt-0.5"></i>
-                                    <span><strong>Zero Card Data Storage:</strong> Card numbers and CVV codes are never handled or stored on LearnBuddy servers.</span>
+                                    <span><strong>Zero Card Data Storage:</strong> Card numbers and CVV codes are never handled or stored on NCIIT CAMPUS servers.</span>
                                 </p>
                                 <p class="flex items-start gap-1.5">
                                     <i class="fas fa-check-double text-emerald-600 mt-0.5"></i>
@@ -870,7 +870,7 @@
                                         <!-- Zero-Storage Guarantee Note -->
                                         <div class="p-3 rounded-xl bg-neutral-50 border border-neutral-200/80 text-[11px] text-neutral-600 flex items-start gap-2">
                                             <i class="fas fa-shield-alt text-emerald-600 mt-0.5 shrink-0"></i>
-                                            <span>LearnBuddy protects your privacy. Card details are encrypted and securely authorized via the payment provider network.</span>
+                                            <span>NCIIT CAMPUS protects your privacy. Card details are encrypted and securely authorized via the payment provider network.</span>
                                         </div>
                                     </div>
 
@@ -964,7 +964,7 @@
                     <div class="p-4 rounded-2xl bg-neutral-50 text-xs space-y-2 border border-neutral-200/80">
                         <div class="flex justify-between">
                             <span class="text-neutral-500">Merchant:</span>
-                            <span class="font-bold text-neutral-900">LearnBuddy Sri Lanka</span>
+                            <span class="font-bold text-neutral-900">NCIIT CAMPUS Sri Lanka</span>
                         </div>
                         <div class="flex justify-between">
                             <span class="text-neutral-500">Transaction Amount:</span>

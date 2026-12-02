@@ -288,7 +288,7 @@
                                         x-model="replyText"
                                         rows="4"
                                         required
-                                        placeholder="Hello {{ $msg->name }},&#10;&#10;Thank you for contacting LearnBuddy Support. Regarding your request..."
+                                        placeholder="Hello {{ $msg->name }},&#10;&#10;Thank you for contacting NCIIT CAMPUS Support. Regarding your request..."
                                         class="w-full p-3.5 rounded-xl border border-[#E5E5E5] bg-[#F7F7F5] focus:bg-white text-xs sm:text-sm text-[#0A0A0A] focus:outline-none focus:border-[#FF5F00] transition leading-relaxed font-sans"
                                     ></textarea>
                                 </div>
@@ -296,7 +296,7 @@
                                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-1">
                                     <p class="text-[11px] text-[#6B6B6B]">
                                         <i class="fab fa-google text-red-500 mr-1"></i>
-                                        Clicking below saves this reply in LearnBuddy and redirects to Gmail with recipient, subject, and message pre-filled.
+                                        Clicking below saves this reply in NCIIT CAMPUS and redirects to Gmail with recipient, subject, and message pre-filled.
                                     </p>
 
                                     <div class="flex items-center gap-2 self-end sm:self-auto">

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>{{ $title ?? 'LearnBuddy · Smart Learning Platform' }}</title>
+    <title>{{ $title ?? 'NCIIT CAMPUS · Smart Learning Platform' }}</title>
     <meta name="description" content="Commercial-quality Learning Management System in Sri Lanka offering verified online, physical classroom, and hybrid courses.">
 
     <!-- Brand Favicon -->

@@ -93,7 +93,7 @@
                             <i class="fas fa-info-circle"></i> Security Verification Policy:
                         </div>
                         <p class="text-blue-800/90 leading-relaxed">
-                            To protect against fraud, <strong>browser redirects are not trusted as proof of payment</strong>. Enrolment access unlocks strictly after an authenticated server-to-server confirmation (IPN) is verified by LearnBuddy.
+                            To protect against fraud, <strong>browser redirects are not trusted as proof of payment</strong>. Enrolment access unlocks strictly after an authenticated server-to-server confirmation (IPN) is verified by NCIIT CAMPUS.
                         </p>
                         <p class="text-[11px] text-blue-700/80">
                             This verification typically completes in a few seconds. If you just completed payment in the gateway, click the button below to refresh status.

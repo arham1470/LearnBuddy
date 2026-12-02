@@ -1,4 +1,4 @@
-<x-layouts.public title="My Notifications · LearnBuddy">
+<x-layouts.public title="My Notifications · NCIIT CAMPUS">
     <!-- HEADER -->
     <section class="bg-lb-peach pt-8 sm:pt-12 pb-10 sm:pb-14 rounded-b-[32px] sm:rounded-b-[48px] border-b border-orange-100">
         <div class="max-w-[1000px] mx-auto px-4 sm:px-6">
@@ -23,7 +23,7 @@
                         @endif
                     </div>
                     <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-lb-black">
-                        Stay Updated with <span class="text-lb-orange">LearnBuddy</span>
+                        Stay Updated with <span class="text-lb-orange">NCIIT CAMPUS</span>
                     </h1>
                     <p class="text-xs sm:text-sm text-neutral-600">
                         Live-class reminders, course announcements, assignment feedback, and payment receipts.

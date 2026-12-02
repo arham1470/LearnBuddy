@@ -1,4 +1,4 @@
-<x-layouts.public :title="'Certificate Eligibility: ' . $course->title . ' · LearnBuddy'">
+<x-layouts.public :title="'Certificate Eligibility: ' . $course->title . ' · NCIIT CAMPUS'">
     <!-- HEADER -->
     <section class="bg-lb-peach pt-8 sm:pt-12 pb-10 sm:pb-14 rounded-b-[32px] sm:rounded-b-[48px] border-b border-orange-100">
         <div class="max-w-[1000px] mx-auto px-4 sm:px-6">
@@ -223,7 +223,7 @@
                     <i class="fas fa-shield-alt text-emerald-600 mr-1"></i> Tamper-Proof Credential Policy:
                 </p>
                 <p>
-                    LearnBuddy certificates are issued strictly through automated server-side verification of student progress, submissions, and quiz scoring. Each certificate includes a unique, non-guessable credential identifier and an immutable cryptographic SHA-256 verification hash to prevent forgery and unauthorized duplicate issuance.
+                    NCIIT CAMPUS certificates are issued strictly through automated server-side verification of student progress, submissions, and quiz scoring. Each certificate includes a unique, non-guessable credential identifier and an immutable cryptographic SHA-256 verification hash to prevent forgery and unauthorized duplicate issuance.
                 </p>
             </div>
 

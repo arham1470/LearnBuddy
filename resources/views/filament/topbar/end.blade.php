@@ -99,7 +99,7 @@
         <button
             type="submit"
             class="lb-topbar-logout-btn"
-            title="Sign out of LearnBuddy"
+            title="Sign out of NCIIT CAMPUS"
             aria-label="Sign out"
             style="width: 2.25rem; height: 2.25rem; min-width: 2.25rem; min-height: 2.25rem; border-radius: 9999px; background-color: #F7F7F5; border: 1px solid #E5E5E5; color: #6B6B6B; cursor: pointer; padding: 0; display: inline-flex; align-items: center; justify-content: center;"
         >

@@ -27,7 +27,7 @@ class EnsureUserHasRole
             $request->session()->regenerateToken();
 
             return redirect()->route('login')->withErrors([
-                'email' => 'Your account is inactive. Please contact LearnBuddy support.',
+                'email' => 'Your account is inactive. Please contact NCIIT CAMPUS support.',
             ]);
         }
 

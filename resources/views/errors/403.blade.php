@@ -1,4 +1,4 @@
-<x-layouts.public title="403 - Access Restricted · LearnBuddy" description="You do not have permission to access this resource on LearnBuddy.">
+<x-layouts.public title="403 - Access Restricted · NCIIT CAMPUS" description="You do not have permission to access this resource on NCIIT CAMPUS.">
     <section class="min-h-[calc(100vh-140px)] flex items-center justify-center py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="w-full max-w-xl text-center">
             <!-- Graphical Icon Badge -->
@@ -59,7 +59,7 @@
                     <div class="p-3.5 rounded-2xl bg-orange-50/70 border border-orange-100 text-xs text-neutral-600 flex items-start gap-2.5 mb-6">
                         <i class="fas fa-info-circle text-lb-orange text-sm shrink-0 mt-0.5" aria-hidden="true"></i>
                         <span>
-                            Need faculty or administrator access? Contact your LearnBuddy campus coordinator or switch to an authorized faculty account.
+                            Need faculty or administrator access? Contact your NCIIT CAMPUS campus coordinator or switch to an authorized faculty account.
                         </span>
                     </div>
                 @else
@@ -148,7 +148,7 @@
 
             <!-- Footer Support Contact -->
             <p class="mt-8 text-xs text-neutral-400">
-                Need assistance? Contact LearnBuddy support at <a href="mailto:support@learnbuddy.lk" class="text-lb-orange hover:underline font-medium">support@learnbuddy.lk</a>
+                Need assistance? Contact NCIIT CAMPUS support at <a href="mailto:support@learnbuddy.lk" class="text-lb-orange hover:underline font-medium">support@learnbuddy.lk</a>
             </p>
         </div>
     </section>

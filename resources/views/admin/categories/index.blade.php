@@ -14,7 +14,7 @@
                 <span class="text-[#0A0A0A] font-semibold">Categories</span>
             </div>
             <h1 class="text-2xl sm:text-3xl font-extrabold text-[#0A0A0A] tracking-tight">Course Categories</h1>
-            <p class="text-[0.875rem] text-[#6B6B6B] mt-1">Taxonomy for grouping, organizing, and filtering courses across LearnBuddy.</p>
+            <p class="text-[0.875rem] text-[#6B6B6B] mt-1">Taxonomy for grouping, organizing, and filtering courses across NCIIT CAMPUS.</p>
         </div>
         <div class="flex items-center gap-3">
             <a href="{{ route('admin.courses.index') }}"

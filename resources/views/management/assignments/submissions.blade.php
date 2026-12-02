@@ -1,4 +1,4 @@
-<x-layouts.public title="Submissions: {{ $assignment->title }} - LearnBuddy" description="Review and grade student submissions.">
+<x-layouts.public title="Submissions: {{ $assignment->title }} - NCIIT CAMPUS" description="Review and grade student submissions.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-6xl mx-auto space-y-6">
             <!-- Breadcrumbs -->

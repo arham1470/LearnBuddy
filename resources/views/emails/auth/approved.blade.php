@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your LearnBuddy Account Has Been Approved!</title>
+    <title>Your NCIIT CAMPUS Account Has Been Approved!</title>
     <style>
         body {
             margin: 0;
@@ -144,13 +144,13 @@
                     <div class="content">
                         <h1 class="greeting">Welcome, {{ $user->name }}! 🎉</h1>
                         <p class="text">
-                            Great news! Your <strong>LearnBuddy</strong> account has been reviewed and officially approved by our administrator. Your student account is now fully active and ready for use.
+                            Great news! Your <strong>NCIIT CAMPUS</strong> account has been reviewed and officially approved by our administrator. Your student account is now fully active and ready for use.
                         </p>
 
                         <!-- CTA Button -->
                         <div class="cta-container">
                             <a href="{{ $loginUrl }}" class="btn-cta">
-                                Sign In to LearnBuddy &rarr;
+                                Sign In to NCIIT CAMPUS &rarr;
                             </a>
                         </div>
 
@@ -171,7 +171,7 @@
                     <!-- Footer -->
                     <div class="footer">
                         <p style="margin: 0 0 6px;">
-                            &copy; {{ date('Y') }} LearnBuddy Sri Lanka. All rights reserved.
+                            &copy; {{ date('Y') }} NCIIT CAMPUS Sri Lanka. All rights reserved.
                         </p>
                         <p style="margin: 0;">
                             Empowering modern learners across Sri Lanka &bull; <a href="mailto:support@learnbuddy.lk" style="color: #FF5E00; text-decoration: none;">support@learnbuddy.lk</a>

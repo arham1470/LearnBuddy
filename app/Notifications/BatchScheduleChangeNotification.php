@@ -45,7 +45,7 @@ class BatchScheduleChangeNotification extends Notification implements ShouldQueu
         $isCancelled = ($this->changeType === 'cancelled');
 
         $mail = (new MailMessage)
-            ->subject(($isCancelled ? 'Campus Batch Cancelled: ' : 'Campus Schedule Update: ').$this->batch->batch_code.' · LearnBuddy')
+            ->subject(($isCancelled ? 'Campus Batch Cancelled: ' : 'Campus Schedule Update: ').$this->batch->batch_code.' · NCIIT CAMPUS')
             ->greeting("Hello, {$notifiable->name}!");
 
         if ($isCancelled) {

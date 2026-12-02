@@ -1,5 +1,5 @@
 {{--
-    LearnBuddy Dashboard Stats Overview Widget
+    NCIIT CAMPUS Dashboard Stats Overview Widget
     6 Premium Cards with Active Courses Featured in Orange Gradient
     Single root node for Livewire v3 compatibility with bulletproof SVG constraints
 --}}

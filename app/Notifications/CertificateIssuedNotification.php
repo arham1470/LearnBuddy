@@ -41,13 +41,13 @@ class CertificateIssuedNotification extends Notification implements ShouldQueue
     public function toMail(object $notifiable): MailMessage
     {
         return (new MailMessage)
-            ->subject("Certificate of Completion: {$this->course->title} · LearnBuddy")
+            ->subject("Certificate of Completion: {$this->course->title} · NCIIT CAMPUS")
             ->greeting("Congratulations, {$notifiable->name}!")
             ->line("Congratulations on completing **{$this->course->title}**!")
             ->line('Your official Certificate of Completion has been issued.')
             ->line("Certificate Credential ID: **{$this->certificateCode}**")
             ->action('View Course', route('learning.index', $this->course))
-            ->line('Congratulations on your academic achievement with LearnBuddy!');
+            ->line('Congratulations on your academic achievement with NCIIT CAMPUS!');
     }
 
     public function toArray(object $notifiable): array

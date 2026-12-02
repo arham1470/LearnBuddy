@@ -1,4 +1,4 @@
-<x-layouts.public title="Become an Instructor · Teach on LearnBuddy Sri Lanka">
+<x-layouts.public title="Become an Instructor · Teach on NCIIT CAMPUS Sri Lanka">
 
     <!-- HERO SECTION -->
     <section class="relative bg-gradient-to-b from-[#FFF5ED] via-[#FFF9F5] to-white pt-12 sm:pt-16 pb-16 sm:pb-24 overflow-hidden border-b border-orange-100/60">
@@ -11,7 +11,7 @@
                 <!-- Badge -->
                 <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-orange-200 shadow-xs text-xs font-bold text-[#FF5F00]">
                     <i class="fas fa-chalkboard-teacher"></i>
-                    <span>Teach on LearnBuddy</span>
+                    <span>Teach on NCIIT CAMPUS</span>
                 </div>
 
                 <!-- Main Heading -->
@@ -61,12 +61,12 @@
         </div>
     </section>
 
-    <!-- WHY TEACH ON LEARNBUDDY -->
+    <!-- WHY TEACH ON NCIIT CAMPUS -->
     <section id="why-teach" class="py-16 sm:py-24 bg-white">
         <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
             <div class="text-center max-w-2xl mx-auto mb-14">
                 <span class="text-xs font-bold text-[#FF5F00] uppercase tracking-wider">Instructor Perks</span>
-                <h2 class="text-2xl sm:text-4xl font-extrabold text-[#0A0A0A] mt-2 tracking-tight">Why Teach With LearnBuddy?</h2>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-[#0A0A0A] mt-2 tracking-tight">Why Teach With NCIIT CAMPUS?</h2>
                 <p class="text-sm sm:text-base text-neutral-600 mt-2">Everything you need to create, deliver, and monetize top-tier education.</p>
             </div>
 
@@ -92,7 +92,7 @@
                     <div class="space-y-1.5 flex-1">
                         <h3 class="font-bold text-base text-[#0A0A0A]">Built-in Live Video Classroom</h3>
                         <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed">
-                            No external subscriptions required. Host interactive live video sessions, share screens, and engage learners directly inside LearnBuddy.
+                            No external subscriptions required. Host interactive live video sessions, share screens, and engage learners directly inside NCIIT CAMPUS.
                         </p>
                     </div>
                 </div>
@@ -179,7 +179,7 @@
             <!-- Title & Prompt -->
             <div class="text-center mb-10">
                 <span class="text-xs font-bold text-[#FF5F00] uppercase tracking-wider">Instructor Registration</span>
-                <h2 class="text-2xl sm:text-4xl font-extrabold text-[#0A0A0A] mt-2 tracking-tight">Apply to Teach on LearnBuddy</h2>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-[#0A0A0A] mt-2 tracking-tight">Apply to Teach on NCIIT CAMPUS</h2>
                 <p class="text-sm text-neutral-600 mt-2">Complete the form below to initiate your instructor onboarding review.</p>
             </div>
 
@@ -482,7 +482,7 @@
                                 <input type="checkbox" name="terms" value="1" required
                                        class="mt-0.5 rounded text-[#FF5F00] focus:ring-[#FF5F00]">
                                 <span class="text-xs text-neutral-600 leading-snug">
-                                    I agree to the LearnBuddy Instructor Terms of Service, Revenue Sharing policies, and Academic Quality Guidelines.
+                                    I agree to the NCIIT CAMPUS Instructor Terms of Service, Revenue Sharing policies, and Academic Quality Guidelines.
                                 </span>
                             </label>
                             @error('terms') <p class="text-xs text-rose-500 mt-1">{{ $message }}</p> @enderror
@@ -520,7 +520,7 @@
                 <div class="bg-white rounded-2xl border border-neutral-200/80 overflow-hidden">
                     <button type="button" @click="activeFaq = (activeFaq === 1 ? null : 1)"
                             class="w-full px-5 py-4 flex items-center justify-between text-left font-bold text-sm text-[#0A0A0A] cursor-pointer">
-                        <span>How much do instructors earn on LearnBuddy?</span>
+                        <span>How much do instructors earn on NCIIT CAMPUS?</span>
                         <i class="fas fa-chevron-down text-xs text-neutral-400 transition-transform duration-200" :class="{ 'rotate-180 text-[#FF5F00]': activeFaq === 1 }"></i>
                     </button>
                     <div x-show="activeFaq === 1" x-collapse class="px-5 pb-5 text-xs sm:text-sm text-neutral-600 leading-relaxed border-t border-neutral-100 pt-3">

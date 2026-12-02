@@ -64,7 +64,7 @@ class MailjetTransport extends AbstractTransport
             'To' => $to,
             'Cc' => ! empty($cc) ? $cc : null,
             'Bcc' => ! empty($bcc) ? $bcc : null,
-            'Subject' => $email->getSubject() ?: 'LearnBuddy Notification',
+            'Subject' => $email->getSubject() ?: 'NCIIT CAMPUS Notification',
             'TextPart' => $email->getTextBody() ?: strip_tags((string) $email->getHtmlBody()),
             'HTMLPart' => $email->getHtmlBody() ?: nl2br((string) $email->getTextBody()),
         ]);

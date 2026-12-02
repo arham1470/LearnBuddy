@@ -13,7 +13,7 @@ return [
     |
     */
 
-    'name' => env('APP_NAME', 'LearnBuddy'),
+    'name' => env('APP_NAME', 'NCIIT CAMPUS'),
 
     /*
     |--------------------------------------------------------------------------

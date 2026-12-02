@@ -1,4 +1,4 @@
-<x-layouts.public title="Verify Your Email - LearnBuddy" description="Verify your email address to activate your full LearnBuddy account.">
+<x-layouts.public title="Verify Your Email - NCIIT CAMPUS" description="Verify your email address to activate your full NCIIT CAMPUS account.">
     <section class="min-h-[calc(100vh-140px)] flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/50">
         <div class="w-full max-w-md">
             <!-- Brand & Heading -->
@@ -8,7 +8,7 @@
                 </div>
                 <h1 class="text-3xl font-extrabold text-lb-black tracking-tight">Verify your email</h1>
                 <p class="mt-2 text-sm text-neutral-600">
-                    Thanks for joining LearnBuddy! Please click on the verification link we sent to your inbox to activate your account.
+                    Thanks for joining NCIIT CAMPUS! Please click on the verification link we sent to your inbox to activate your account.
                 </p>
             </div>
 

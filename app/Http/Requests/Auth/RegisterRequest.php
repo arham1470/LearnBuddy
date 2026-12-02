@@ -41,7 +41,7 @@ class RegisterRequest extends FormRequest
     public function messages(): array
     {
         return [
-            'terms.accepted' => 'You must agree to the LearnBuddy Terms of Service and Privacy Policy.',
+            'terms.accepted' => 'You must agree to the NCIIT CAMPUS Terms of Service and Privacy Policy.',
         ];
     }
 

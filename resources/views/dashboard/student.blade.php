@@ -1,4 +1,4 @@
-<x-layouts.public title="Student Learning Dashboard · LearnBuddy">
+<x-layouts.public title="Student Learning Dashboard · NCIIT CAMPUS">
     <!-- DASHBOARD BANNER -->
     <section class="bg-neutral-900 text-white pt-8 sm:pt-12 pb-12 sm:pb-16 rounded-b-[32px] sm:rounded-b-[48px] relative overflow-hidden">
         <div class="absolute -top-24 -right-24 w-96 h-96 bg-lb-orange/15 rounded-full blur-3xl pointer-events-none"></div>

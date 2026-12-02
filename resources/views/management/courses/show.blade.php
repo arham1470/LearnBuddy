@@ -1,4 +1,4 @@
-<x-layouts.public title="{{ $course->title }} (Management) - LearnBuddy" description="Course management console, curriculum authoring, and publication lifecycle.">
+<x-layouts.public title="{{ $course->title }} (Management) - NCIIT CAMPUS" description="Course management console, curriculum authoring, and publication lifecycle.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-6xl mx-auto space-y-8">
             <!-- Breadcrumbs -->
@@ -851,7 +851,7 @@
                         const csrfToken = document.querySelector('meta[name=csrf-token]')?.getAttribute('content') || '';
 
                         try {
-                            // 1. Request direct upload URL from LearnBuddy backend
+                            // 1. Request direct upload URL from NCIIT CAMPUS backend
                             const sessionRes = await fetch(this.uploadSessionUrl, {
                                 method: 'POST',
                                 headers: {

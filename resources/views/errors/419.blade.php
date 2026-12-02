@@ -1,4 +1,4 @@
-<x-layouts.public title="419 - Page Expired · LearnBuddy" description="Your session has expired. Please refresh the page and try again.">
+<x-layouts.public title="419 - Page Expired · NCIIT CAMPUS" description="Your session has expired. Please refresh the page and try again.">
     <section class="min-h-[calc(100vh-140px)] flex items-center justify-center py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="w-full max-w-xl text-center">
             <!-- Graphical Icon Badge -->

@@ -1,4 +1,4 @@
-<x-layouts.public title="LearnBuddy · Smart Learning Platform Sri Lanka">
+<x-layouts.public title="NCIIT CAMPUS · Smart Learning Platform Sri Lanka">
     <!-- HERO SECTION -->
     <section class="bg-lb-peach pt-8 sm:pt-14 pb-16 sm:pb-24 rounded-b-[32px] sm:rounded-b-[48px] overflow-hidden">
         <div class="max-w-[1140px] mx-auto px-4 sm:px-6">
@@ -58,13 +58,13 @@
                         @if (file_exists(public_path('images/hero.png')))
                             <img
                                 src="{{ asset('images/hero.png') }}"
-                                alt="LearnBuddy Student Learning"
+                                alt="NCIIT CAMPUS Student Learning"
                                 class="relative z-10 w-full h-auto object-contain drop-shadow-2xl mx-auto"
                                 loading="eager"
                             >
                         @else
                             <div class="relative z-10 w-full h-80 bg-white/60 rounded-3xl flex items-center justify-center border border-white">
-                                <span class="text-neutral-500 font-semibold">LearnBuddy Hero Graphic</span>
+                                <span class="text-neutral-500 font-semibold">NCIIT CAMPUS Hero Graphic</span>
                             </div>
                         @endif
                     </div>
@@ -382,7 +382,7 @@
                             </span>
                         </button>
                         <div x-show="active === 2" x-collapse class="px-5 pb-5 text-xs sm:text-sm text-neutral-600 leading-relaxed">
-                            Yes! Every LearnBuddy page, video player, and interactive quiz is mobile-first and tested from small 360px phones up to tablets and desktops.
+                            Yes! Every NCIIT CAMPUS page, video player, and interactive quiz is mobile-first and tested from small 360px phones up to tablets and desktops.
                         </div>
                     </div>
 

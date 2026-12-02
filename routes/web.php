@@ -314,7 +314,7 @@ Route::middleware('auth')->group(function () {
 
     /*
     |--------------------------------------------------------------------------
-    | LearnBuddy Super Admin Dashboard & Administration
+    | NCIIT CAMPUS Super Admin Dashboard & Administration
     |--------------------------------------------------------------------------
     */
     Route::middleware('role:admin')->prefix('admin')->as('admin.')->group(function () {

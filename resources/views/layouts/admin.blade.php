@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>@yield('title', 'Dashboard') - LearnBuddy Super Admin</title>
+    <title>@yield('title', 'Dashboard') - NCIIT CAMPUS Super Admin</title>
 
     <link rel="icon" href="{{ asset('images/logo.png') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -120,7 +120,7 @@
             z-index: 40 !important;
         }
 
-        /* LearnBuddy Brand Custom Scrollbar for Admin Sidebar Navigation */
+        /* NCIIT CAMPUS Brand Custom Scrollbar for Admin Sidebar Navigation */
         .admin-sidebar-nav {
             overflow-y: auto !important;
             overflow-x: hidden !important;
@@ -188,13 +188,13 @@
                         <!-- Full Dark Mode Logo when expanded (Centered & Scaled Up) -->
                         <img x-show="sidebarOpen" x-cloak
                              src="{{ asset('images/logo-dark.png') }}"
-                             alt="LearnBuddy"
+                             alt="NCIIT CAMPUS"
                              class="h-11 w-auto max-w-[210px] object-contain group-hover:opacity-90 group-hover:scale-[1.02] transition-all">
 
                         <!-- Compact Icon Mark when collapsed -->
                         <img x-show="!sidebarOpen" x-cloak
                              src="{{ asset('images/only-logo.png') }}"
-                             alt="LearnBuddy"
+                             alt="NCIIT CAMPUS"
                              class="h-10 w-10 object-contain group-hover:scale-105 transition-transform shrink-0">
                     </a>
 
@@ -204,7 +204,7 @@
                     </button>
                 </div>
 
-                <!-- Navigation Links List (Fixed, Non-scrollable, Modern LearnBuddy Brand UI) -->
+                <!-- Navigation Links List (Fixed, Non-scrollable, Modern NCIIT CAMPUS Brand UI) -->
                 @php
                     $isDashboardActive = request()->routeIs('admin.dashboard');
                     $isAcademicActive = request()->routeIs('admin.courses.*', 'admin.categories.*');
@@ -902,7 +902,7 @@
     </div>
 
     <!-- ============================================================
-         CUSTOM CONFIRMATION DIALOG (Universal LearnBuddy modal)
+         CUSTOM CONFIRMATION DIALOG (Universal NCIIT CAMPUS modal)
          ============================================================ -->
     <x-confirm-dialog />
 

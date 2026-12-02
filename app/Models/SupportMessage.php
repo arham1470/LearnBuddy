@@ -112,7 +112,7 @@ class SupportMessage extends Model
      */
     public function buildGmailComposeUrl(?string $replyText = null): string
     {
-        $subject = "Re: {$this->subject} · LearnBuddy Support";
+        $subject = "Re: {$this->subject} · NCIIT CAMPUS Support";
 
         $bodyContent = trim($replyText ?? '');
         $bodyContent .= "\n\n";

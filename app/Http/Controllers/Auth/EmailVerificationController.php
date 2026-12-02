@@ -29,7 +29,7 @@ class EmailVerificationController extends Controller
     {
         $request->fulfill();
 
-        return redirect()->route('home')->with('status', __('Your email address has been verified! Welcome to LearnBuddy.'));
+        return redirect()->route('home')->with('status', __('Your email address has been verified! Welcome to NCIIT CAMPUS.'));
     }
 
     /**

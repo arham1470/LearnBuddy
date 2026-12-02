@@ -6,9 +6,9 @@
             <div class="lg:col-span-4 space-y-4">
                 <a href="{{ url('/') }}" class="inline-block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-lb-orange rounded-lg">
                     @if (file_exists(public_path('images/logo.png')))
-                        <img src="{{ asset('images/logo.png') }}" alt="LearnBuddy" class="h-10 sm:h-12 w-auto object-contain">
+                        <img src="{{ asset('images/logo.png') }}" alt="NCIIT CAMPUS" class="h-10 sm:h-12 w-auto object-contain">
                     @else
-                        <span class="text-2xl sm:text-3xl font-extrabold tracking-tight text-lb-black">Learn<span class="text-lb-orange">Buddy</span>.</span>
+                        <span class="text-2xl sm:text-3xl font-extrabold tracking-tight text-lb-black">NCIIT <span class="text-lb-orange">CAMPUS</span></span>
                     @endif
                 </a>
                 <p class="text-xs sm:text-sm text-neutral-600 leading-relaxed max-w-sm">
@@ -22,7 +22,7 @@
                         target="_blank"
                         rel="noopener noreferrer"
                         class="w-9 h-9 rounded-full bg-white flex items-center justify-center text-neutral-800 hover:bg-lb-orange hover:text-white transition shadow-lb-sm"
-                        aria-label="LearnBuddy on Facebook"
+                        aria-label="NCIIT CAMPUS on Facebook"
                     >
                         <i class="fab fa-facebook-f text-xs" aria-hidden="true"></i>
                     </a>
@@ -31,7 +31,7 @@
                         target="_blank"
                         rel="noopener noreferrer"
                         class="w-9 h-9 rounded-full bg-white flex items-center justify-center text-neutral-800 hover:bg-lb-orange hover:text-white transition shadow-lb-sm"
-                        aria-label="LearnBuddy on X / Twitter"
+                        aria-label="NCIIT CAMPUS on X / Twitter"
                     >
                         <i class="fab fa-twitter text-xs" aria-hidden="true"></i>
                     </a>
@@ -40,7 +40,7 @@
                         target="_blank"
                         rel="noopener noreferrer"
                         class="w-9 h-9 rounded-full bg-white flex items-center justify-center text-neutral-800 hover:bg-lb-orange hover:text-white transition shadow-lb-sm"
-                        aria-label="LearnBuddy on Instagram"
+                        aria-label="NCIIT CAMPUS on Instagram"
                     >
                         <i class="fab fa-instagram text-xs" aria-hidden="true"></i>
                     </a>
@@ -49,7 +49,7 @@
                         target="_blank"
                         rel="noopener noreferrer"
                         class="w-9 h-9 rounded-full bg-white flex items-center justify-center text-neutral-800 hover:bg-lb-orange hover:text-white transition shadow-lb-sm"
-                        aria-label="LearnBuddy on LinkedIn"
+                        aria-label="NCIIT CAMPUS on LinkedIn"
                     >
                         <i class="fab fa-linkedin-in text-xs" aria-hidden="true"></i>
                     </a>
@@ -65,7 +65,7 @@
                     <li><a href="{{ url('/#about') }}" class="hover:text-lb-orange transition-colors">About Us</a></li>
                     <li><a href="{{ url('/#faq') }}" class="hover:text-lb-orange transition-colors">FAQ</a></li>
                     <li><a href="{{ route('support.create') }}" class="text-[#FF5F00] font-semibold hover:underline">Contact Support</a></li>
-                    <li><a href="{{ route('become-instructor') }}" class="text-[#FF5F00] font-semibold hover:underline">Teach on LearnBuddy</a></li>
+                    <li><a href="{{ route('become-instructor') }}" class="text-[#FF5F00] font-semibold hover:underline">Teach on NCIIT CAMPUS</a></li>
                 </ul>
             </div>
 
@@ -169,7 +169,7 @@
 
             <!-- Copyright & Regulatory Trust -->
             <div class="text-center lg:text-right shrink-0 space-y-1">
-                <p>&copy; {{ date('Y') }} LearnBuddy. Sri Lanka. All rights reserved.</p>
+                <p>&copy; {{ date('Y') }} NCIIT CAMPUS. Sri Lanka. All rights reserved.</p>
                 <p class="text-[11px] text-neutral-500 flex items-center justify-center lg:justify-end gap-1.5">
                     <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
                     <span>CBSL Regulated IPG &bull; 100% Secure LKR Payments</span>

@@ -1,4 +1,4 @@
-<x-layouts.public title="Verify Email Code - LearnBuddy" description="Enter the 6-digit verification code sent to your email.">
+<x-layouts.public title="Verify Email Code - NCIIT CAMPUS" description="Enter the 6-digit verification code sent to your email.">
     <section class="min-h-[calc(100vh-140px)] flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/50">
         <div class="w-full max-w-md">
             <!-- Brand & Heading -->

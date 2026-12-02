@@ -1,4 +1,4 @@
-<x-layouts.public :title="'Verify Certificate Credential · LearnBuddy'">
+<x-layouts.public :title="'Verify Certificate Credential · NCIIT CAMPUS'">
     <!-- HEADER -->
     <section class="bg-lb-peach pt-8 sm:pt-14 pb-10 sm:pb-16 rounded-b-[32px] sm:rounded-b-[48px] border-b border-orange-100">
         <div class="max-w-[850px] mx-auto px-4 sm:px-6 text-center space-y-4">
@@ -11,7 +11,7 @@
             </h1>
 
             <p class="text-xs sm:text-sm text-neutral-600 max-w-xl mx-auto">
-                Employers, academic partners, and organizations can instantly verify authentic LearnBuddy academic credentials using the unique certificate code or cryptographic security hash.
+                Employers, academic partners, and organizations can instantly verify authentic NCIIT CAMPUS academic credentials using the unique certificate code or cryptographic security hash.
             </p>
 
             <!-- SEARCH FORM -->
@@ -47,7 +47,7 @@
                     </button>
                 </div>
                 <p class="text-[11px] text-neutral-500 mt-2">
-                    Enter the Certificate Code printed on the lower left of any official LearnBuddy certificate.
+                    Enter the Certificate Code printed on the lower left of any official NCIIT CAMPUS certificate.
                 </p>
             </form>
         </div>
@@ -75,7 +75,7 @@
                                         Official Certificate Verified
                                     </h2>
                                     <p class="text-xs text-neutral-500">
-                                        LearnBuddy Academy Sri Lanka confirms this credential is genuine and in good standing.
+                                        NCIIT CAMPUS Academy Sri Lanka confirms this credential is genuine and in good standing.
                                     </p>
                                 </div>
                             </div>
@@ -122,7 +122,7 @@
 
                             <div class="p-4 rounded-2xl bg-neutral-50 border border-neutral-100 space-y-1 sm:col-span-2">
                                 <span class="text-[10px] font-bold text-neutral-400 uppercase tracking-wider">Issuing Authority</span>
-                                <p class="text-xs font-semibold text-neutral-800">LearnBuddy Academy (Pvt) Ltd, Colombo, Sri Lanka</p>
+                                <p class="text-xs font-semibold text-neutral-800">NCIIT CAMPUS Academy (Pvt) Ltd, Colombo, Sri Lanka</p>
                                 <p class="text-[10px] font-mono text-neutral-400 truncate">Verification Hash: {{ $certificate->verification_hash }}</p>
                             </div>
                         </div>
@@ -151,7 +151,7 @@
                                     Certificate Officially Revoked
                                 </h2>
                                 <p class="text-xs text-neutral-500">
-                                    This certificate is invalid and is no longer recognized by LearnBuddy Academy.
+                                    This certificate is invalid and is no longer recognized by NCIIT CAMPUS Academy.
                                 </p>
                             </div>
                         </div>
@@ -186,7 +186,7 @@
                         </p>
                     </div>
                     <p class="text-xs text-neutral-400 max-w-sm mx-auto">
-                        Please double check the spelling of the code (e.g. <span class="font-mono text-neutral-600">LB-CERT-2026-XXXXXXXX</span>) or contact LearnBuddy support if you believe this is an error.
+                        Please double check the spelling of the code (e.g. <span class="font-mono text-neutral-600">LB-CERT-2026-XXXXXXXX</span>) or contact NCIIT CAMPUS support if you believe this is an error.
                     </p>
                 </div>
 

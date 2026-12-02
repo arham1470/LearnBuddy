@@ -1,4 +1,4 @@
-<x-layouts.public title="{{ $quiz->title }} - LearnBuddy" description="Quiz overview, instructions, and attempt history.">
+<x-layouts.public title="{{ $quiz->title }} - NCIIT CAMPUS" description="Quiz overview, instructions, and attempt history.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-4xl mx-auto space-y-6">
             <!-- Breadcrumbs -->

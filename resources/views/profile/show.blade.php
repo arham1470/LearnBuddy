@@ -1,4 +1,4 @@
-<x-layouts.public title="User Profile - LearnBuddy" description="View account details and role permissions on LearnBuddy.">
+<x-layouts.public title="User Profile - NCIIT CAMPUS" description="View account details and role permissions on NCIIT CAMPUS.">
     <section class="min-h-[calc(100vh-140px)] py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/50">
         <div class="max-w-3xl mx-auto">
             <!-- Header Section -->

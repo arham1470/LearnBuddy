@@ -1,4 +1,4 @@
-<x-layouts.public :title="'Enrollment Confirmation · ' . $enrollment->enrollment_code . ' · LearnBuddy'">
+<x-layouts.public :title="'Enrollment Confirmation · ' . $enrollment->enrollment_code . ' · NCIIT CAMPUS'">
     <!-- CONFIRMATION HERO -->
     <section class="bg-lb-peach pt-8 sm:pt-14 pb-12 sm:pb-16 rounded-b-[32px] sm:rounded-b-[48px] border-b border-orange-100">
         <div class="max-w-[800px] mx-auto px-4 sm:px-6 text-center space-y-3">

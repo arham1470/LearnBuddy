@@ -1,4 +1,4 @@
-<x-layouts.public title="Set New Password - LearnBuddy" description="Enter your new password to restore access to your LearnBuddy account.">
+<x-layouts.public title="Set New Password - NCIIT CAMPUS" description="Enter your new password to restore access to your NCIIT CAMPUS account.">
     <section class="min-h-[calc(100vh-140px)] flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/50">
         <div class="w-full max-w-md">
             <!-- Brand & Heading -->

@@ -85,7 +85,7 @@ class InstructorResource extends Resource
                             ->default(true),
 
                         Toggle::make('is_approved')
-                            ->label('Approved to Teach on LearnBuddy')
+                            ->label('Approved to Teach on NCIIT CAMPUS')
                             ->helperText('Unapproved instructors cannot access course management consoles.')
                             ->default(true),
                     ]),

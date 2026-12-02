@@ -10,12 +10,12 @@
             @if (file_exists(public_path('images/logo.png')))
                 <img
                     src="{{ asset('images/logo.png') }}"
-                    alt="LearnBuddy - Smart Learning Platform"
+                    alt="NCIIT CAMPUS - Smart Learning Platform"
                     class="h-9 sm:h-11 w-auto object-contain"
                 >
             @else
                 <span class="text-2xl sm:text-[26px] font-extrabold tracking-tight text-lb-black whitespace-nowrap">
-                    Learn<span class="text-lb-orange">Buddy</span>.
+                    NCIIT <span class="text-lb-orange">CAMPUS</span>
                 </span>
             @endif
         </a>
@@ -59,7 +59,7 @@
                 href="{{ route('become-instructor') }}"
                 class="transition-colors hover:text-lb-orange whitespace-nowrap {{ request()->routeIs('become-instructor*') ? 'text-lb-orange font-semibold' : 'text-neutral-700' }}"
             >
-                Teach on LearnBuddy
+                Teach on NCIIT CAMPUS
             </a>
         </nav>
 
@@ -417,7 +417,7 @@
                                 <button
                                     type="button"
                                     onclick="confirmDialog({
-                                        title: 'Sign Out of LearnBuddy?',
+                                        title: 'Sign Out of NCIIT CAMPUS?',
                                         message: 'Are you sure you want to sign out of your account? You can sign back in at any time to resume your courses.',
                                         action: '{{ route('logout') }}',
                                         method: 'POST',
@@ -442,7 +442,7 @@
                             <button
                                 type="button"
                                 onclick="confirmDialog({
-                                    title: 'Sign Out of LearnBuddy?',
+                                    title: 'Sign Out of NCIIT CAMPUS?',
                                     message: 'Are you sure you want to sign out of your account? You can sign back in at any time to resume your courses.',
                                     action: '{{ route('logout') }}',
                                     method: 'POST',
@@ -538,7 +538,7 @@
                 <div class="flex items-center justify-between pb-6 border-b border-neutral-100">
                     <a href="{{ url('/') }}" @click="mobileNavOpen = false" class="flex items-center gap-2">
                         @if (file_exists(public_path('images/logo.png')))
-                            <img src="{{ asset('images/logo.png') }}" alt="LearnBuddy" class="h-8 sm:h-9 w-auto object-contain">
+                            <img src="{{ asset('images/logo.png') }}" alt="NCIIT CAMPUS" class="h-8 sm:h-9 w-auto object-contain">
                         @else
                             <span class="text-xl sm:text-2xl font-extrabold text-lb-black">Learn<span class="text-lb-orange">Buddy</span>.</span>
                         @endif
@@ -603,7 +603,7 @@
                     >
                         <span class="flex items-center gap-2">
                             <i class="fas fa-chalkboard-teacher text-xs text-lb-orange" aria-hidden="true"></i>
-                            <span>Teach on LearnBuddy</span>
+                            <span>Teach on NCIIT CAMPUS</span>
                         </span>
                         <i class="fas fa-chevron-right text-xs opacity-50" aria-hidden="true"></i>
                     </a>
@@ -721,7 +721,7 @@
                         <button
                             type="button"
                             onclick="confirmDialog({
-                                title: 'Sign Out of LearnBuddy?',
+                                title: 'Sign Out of NCIIT CAMPUS?',
                                 message: 'Are you sure you want to sign out of your account? You can sign back in at any time to resume your courses.',
                                 action: '{{ route('logout') }}',
                                 method: 'POST',

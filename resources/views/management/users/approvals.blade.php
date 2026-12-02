@@ -1,4 +1,4 @@
-<x-layouts.public title="User Approvals - LearnBuddy Administration" description="Review and approve newly registered student accounts.">
+<x-layouts.public title="User Approvals - NCIIT CAMPUS Administration" description="Review and approve newly registered student accounts.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-7xl mx-auto space-y-8">
             <!-- Breadcrumbs -->

@@ -30,7 +30,7 @@
                         Campus Name <span class="text-rose-500">*</span>
                     </label>
                     <input type="text" id="name" name="name" value="{{ old('name') }}" required
-                           placeholder="e.g. LearnBuddy Colombo Central Campus"
+                           placeholder="e.g. NCIIT CAMPUS Colombo Central Campus"
                            class="w-full px-4 py-2.5 rounded-xl bg-[#F7F7F5] border border-[#E5E5E5] text-sm text-[#0A0A0A] focus:border-[#FF5F00] focus:ring-1 focus:ring-[#FF5F00] outline-none transition-colors">
                     @error('name') <p class="text-xs text-rose-500 mt-1 font-medium">{{ $message }}</p> @enderror
                 </div>

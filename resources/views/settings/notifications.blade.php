@@ -1,4 +1,4 @@
-<x-layouts.public title="Notification Preferences · LearnBuddy">
+<x-layouts.public title="Notification Preferences · NCIIT CAMPUS">
     <!-- HEADER -->
     <section class="bg-lb-peach pt-8 sm:pt-12 pb-10 sm:pb-14 rounded-b-[32px] sm:rounded-b-[48px] border-b border-orange-100">
         <div class="max-w-[850px] mx-auto px-4 sm:px-6">
@@ -47,7 +47,7 @@
                             <span>Communication Channels</span>
                         </h2>
                         <p class="text-xs text-neutral-500 mt-0.5">
-                            Select the delivery mediums you want LearnBuddy to reach you on.
+                            Select the delivery mediums you want NCIIT CAMPUS to reach you on.
                         </p>
                     </div>
 

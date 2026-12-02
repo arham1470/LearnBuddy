@@ -1,4 +1,4 @@
-<x-layouts.public title="{{ $batch->batch_name }} - My Campus Batch - LearnBuddy" description="View your physical campus schedule, classroom venue, and personal attendance history.">
+<x-layouts.public title="{{ $batch->batch_name }} - My Campus Batch - NCIIT CAMPUS" description="View your physical campus schedule, classroom venue, and personal attendance history.">
     <section class="min-h-[calc(100vh-140px)] py-8 sm:py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="max-w-5xl mx-auto space-y-8">
             <!-- Breadcrumbs -->

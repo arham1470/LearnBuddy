@@ -46,7 +46,7 @@ class LiveClassStatusNotification extends Notification implements ShouldQueue
         $timeColombo = $this->liveClass->scheduled_start_time->setTimezone('Asia/Colombo')->format('h:i A on d M Y');
 
         $mail = (new MailMessage)
-            ->subject("Live Class {$statusWord}: {$this->liveClass->title} · LearnBuddy")
+            ->subject("Live Class {$statusWord}: {$this->liveClass->title} · NCIIT CAMPUS")
             ->greeting("Hello, {$notifiable->name}!");
 
         if ($isCancelled) {

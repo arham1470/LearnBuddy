@@ -45,7 +45,7 @@ class QuizResultNotification extends Notification implements ShouldQueue
         $totalMarks = $this->attempt->total_marks ?: $this->quiz->totalMarks();
 
         return (new MailMessage)
-            ->subject("Quiz Result [{$statusWord}]: {$this->quiz->title} · LearnBuddy")
+            ->subject("Quiz Result [{$statusWord}]: {$this->quiz->title} · NCIIT CAMPUS")
             ->greeting("Hello, {$notifiable->name}!")
             ->line("Your attempt #{$this->attempt->attempt_number} for **{$this->quiz->title}** has been scored.")
             ->line("Score: **{$this->attempt->score} / {$totalMarks}** ({$this->attempt->percentage}%)")

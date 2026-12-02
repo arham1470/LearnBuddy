@@ -1,4 +1,4 @@
-<x-layouts.public title="404 - Page Not Found · LearnBuddy" description="The page you are looking for does not exist on LearnBuddy.">
+<x-layouts.public title="404 - Page Not Found · NCIIT CAMPUS" description="The page you are looking for does not exist on NCIIT CAMPUS.">
     <section class="min-h-[calc(100vh-140px)] flex items-center justify-center py-12 sm:py-16 px-4 sm:px-6 lg:px-8 bg-neutral-50/60">
         <div class="w-full max-w-xl text-center">
             <!-- Graphical Icon Badge -->

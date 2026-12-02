@@ -1,4 +1,4 @@
-<x-layouts.public title="Live Room - {{ $liveClass->title }} - LearnBuddy" description="Interactive virtual classroom live meeting room.">
+<x-layouts.public title="Live Room - {{ $liveClass->title }} - NCIIT CAMPUS" description="Interactive virtual classroom live meeting room.">
     <script>
         // Immediately flag body for full-viewport live room mode
         document.body.classList.add('live-room-active');
@@ -114,7 +114,7 @@
             <!-- Left: Brand / Title / Meta -->
             <div class="flex items-center gap-3 min-w-0">
                 <a href="{{ route('courses.live-classes.show', [$course->slug, $liveClass]) }}" class="shrink-0 flex items-center gap-2 group" title="Return to Session Overview">
-                    <img src="{{ asset('images/only-logo.png') }}" alt="LearnBuddy" class="h-7 sm:h-8 w-auto transition-transform group-hover:scale-105">
+                    <img src="{{ asset('images/only-logo.png') }}" alt="NCIIT CAMPUS" class="h-7 sm:h-8 w-auto transition-transform group-hover:scale-105">
                 </a>
 
                 <div class="h-5 w-px bg-neutral-800 hidden sm:block"></div>

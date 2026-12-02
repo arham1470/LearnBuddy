@@ -34,7 +34,7 @@
                     <span class="w-2 h-2 rounded-full bg-[#FF5F00] animate-pulse"></span>
                     <span>Admin Command Center</span>
                     <span class="text-neutral-300">•</span>
-                    <span class="text-neutral-600 font-semibold normal-case">LearnBuddy Sri Lanka</span>
+                    <span class="text-neutral-600 font-semibold normal-case">NCIIT CAMPUS Sri Lanka</span>
                 </div>
 
                 <!-- Personalized Greeting -->

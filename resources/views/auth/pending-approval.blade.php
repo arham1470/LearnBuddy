@@ -1,4 +1,4 @@
-<x-layouts.public title="Account Pending Approval - LearnBuddy" description="Your LearnBuddy account is awaiting administrative approval.">
+<x-layouts.public title="Account Pending Approval - NCIIT CAMPUS" description="Your NCIIT CAMPUS account is awaiting administrative approval.">
     <section class="min-h-[calc(100vh-140px)] flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 bg-neutral-50/50">
         <div class="w-full max-w-lg">
             <!-- Brand & Heading -->
@@ -11,7 +11,7 @@
                 </div>
                 <h1 class="text-3xl font-extrabold text-lb-black tracking-tight">Account Pending Approval</h1>
                 <p class="mt-2 text-sm text-neutral-600 max-w-sm mx-auto">
-                    Welcome! Your email address has been verified. Your registration is now awaiting review by a LearnBuddy administrator.
+                    Welcome! Your email address has been verified. Your registration is now awaiting review by a NCIIT CAMPUS administrator.
                 </p>
             </div>
 

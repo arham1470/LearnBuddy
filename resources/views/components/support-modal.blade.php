@@ -103,7 +103,7 @@
                     Contact Support
                 </h3>
                 <p class="text-xs text-neutral-500">
-                    Send a direct message to the LearnBuddy team.
+                    Send a direct message to the NCIIT CAMPUS team.
                 </p>
             </div>
         </div>

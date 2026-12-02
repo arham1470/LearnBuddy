@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>{{ $lesson->title }} · {{ $course->title }} · LearnBuddy</title>
+    <title>{{ $lesson->title }} · {{ $course->title }} · NCIIT CAMPUS</title>
 
     <!-- Brand Favicon -->
     <link rel="icon" type="image/png" href="{{ asset('images/logo.png') }}">
@@ -182,7 +182,7 @@
         <input type="hidden" name="is_completed" :value="isCompleted ? 0 : 1">
     </form>
 
-    <!-- Top Learning Theater Navigation Bar (Upgraded Modern LearnBuddy UI) -->
+    <!-- Top Learning Theater Navigation Bar (Upgraded Modern NCIIT CAMPUS UI) -->
     <header class="bg-neutral-950/95 backdrop-blur-md border-b border-neutral-800/80 shrink-0 z-30 sticky top-0 shadow-lb-sm">
         <div class="px-3 sm:px-6 lg:px-8 h-14 sm:h-16 lg:h-[70px] flex items-center justify-between gap-2 sm:gap-6">
             
@@ -736,7 +736,7 @@
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-4">
                         <div>
                             <h3 class="text-base sm:text-lg font-bold text-white">My Lesson Notes</h3>
-                            <p class="text-[11px] sm:text-xs text-neutral-400">Your notes are private to you and saved to your LearnBuddy student profile.</p>
+                            <p class="text-[11px] sm:text-xs text-neutral-400">Your notes are private to you and saved to your NCIIT CAMPUS student profile.</p>
                         </div>
 
                         <div class="flex items-center justify-between sm:justify-end gap-2">
