@@ -31,6 +31,7 @@ use App\Http\Controllers\LearningController;
 use App\Http\Controllers\LiveClassController;
 use App\Http\Controllers\Management\AssignmentManagementController;
 use App\Http\Controllers\Management\CategoryController;
+use App\Http\Controllers\Management\CertificateApprovalController;
 use App\Http\Controllers\Management\CourseBatchManagementController;
 use App\Http\Controllers\Management\CourseController;
 use App\Http\Controllers\Management\CurriculumController;
@@ -299,6 +300,11 @@ Route::middleware('auth')->group(function () {
 
         // Category Management
         Route::resource('categories', CategoryController::class)->except(['show']);
+
+        // Certificate Approval Management (Instructors for their courses, Admins for all)
+        Route::get('certificates/approvals', [CertificateApprovalController::class, 'index'])->name('certificates.approvals');
+        Route::post('certificates/requests/{certificateRequest}/approve', [CertificateApprovalController::class, 'approve'])->name('certificates.approve');
+        Route::post('certificates/requests/{certificateRequest}/reject', [CertificateApprovalController::class, 'reject'])->name('certificates.reject');
     });
 
     /*

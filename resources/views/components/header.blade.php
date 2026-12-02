@@ -373,6 +373,15 @@
                                     <i class="fas fa-chalkboard-teacher w-4 text-center text-lb-orange text-xs" aria-hidden="true"></i>
                                     <span>Course Management</span>
                                 </a>
+
+                                <a
+                                    href="{{ route('management.certificates.approvals') }}"
+                                    class="flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-medium text-neutral-700 hover:text-lb-orange hover:bg-orange-50 transition"
+                                    role="menuitem"
+                                >
+                                    <i class="fas fa-award w-4 text-center text-lb-orange text-xs" aria-hidden="true"></i>
+                                    <span>Certificate Approvals</span>
+                                </a>
                             @else
                                 <a
                                     href="{{ route('student.dashboard') }}"

@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\Certificate;
+use App\Models\CertificateRequest;
 use App\Models\Course;
 use App\Services\Certificates\CertificateService;
 use Illuminate\Contracts\View\View;
@@ -25,25 +26,37 @@ class CertificateController extends Controller
         $user = auth()->user();
         $eligibility = $this->certificateService->checkEligibility($user, $course);
         $certificate = Certificate::where('user_id', $user->id)->where('course_id', $course->id)->first();
+        $certificateRequest = CertificateRequest::where('user_id', $user->id)->where('course_id', $course->id)->first();
 
         if (request()->wantsJson()) {
-            return response()->json($eligibility);
+            return response()->json(array_merge($eligibility, [
+                'certificate_request_status' => $certificateRequest?->status,
+            ]));
         }
 
-        return view('certificates.eligibility', compact('course', 'eligibility', 'certificate'));
+        return view('certificates.eligibility', compact('course', 'eligibility', 'certificate', 'certificateRequest'));
     }
 
     /**
-     * Claim and issue certificate upon server-verified course completion.
+     * Submit a certificate request for instructor approval upon server-verified course completion.
      */
     public function claim(Request $request, Course $course): RedirectResponse
     {
         $user = auth()->user();
 
-        $certificate = $this->certificateService->issueCertificate($user, $course);
+        $existingCertificate = Certificate::where('user_id', $user->id)
+            ->where('course_id', $course->id)
+            ->first();
 
-        return redirect()->route('certificates.show', $certificate)
-            ->with('success', 'Congratulations! Your official certificate of completion has been issued.');
+        if ($existingCertificate) {
+            return redirect()->route('certificates.show', $existingCertificate)
+                ->with('success', 'Your official certificate of completion has already been issued.');
+        }
+
+        $this->certificateService->requestCertificate($user, $course);
+
+        return redirect()->route('certificates.eligibility', $course)
+            ->with('success', 'Your certificate request has been submitted! Your course instructor will review and approve it shortly.');
     }
 
     /**

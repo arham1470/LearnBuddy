@@ -4,12 +4,15 @@ namespace App\Services\Certificates;
 
 use App\Models\AssignmentSubmission;
 use App\Models\Certificate;
+use App\Models\CertificateRequest;
 use App\Models\Course;
 use App\Models\Enrollment;
 use App\Models\LessonProgress;
 use App\Models\QuizAttempt;
 use App\Models\User;
 use App\Notifications\CertificateIssuedNotification;
+use App\Notifications\CertificateRequestRejectedNotification;
+use App\Notifications\CertificateRequestSubmittedNotification;
 use App\Services\Notifications\NotificationDispatcherService;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\ValidationException;
@@ -151,6 +154,104 @@ class CertificateService
             $finalGrade,
             $missingRequirements
         );
+    }
+
+    /**
+     * Submit a student's certificate request for instructor approval.
+     *
+     * @throws ValidationException
+     */
+    public function requestCertificate(User $user, Course $course): CertificateRequest
+    {
+        $eligibility = $this->checkEligibility($user, $course);
+
+        if (! $eligibility['is_eligible']) {
+            throw ValidationException::withMessages([
+                'eligibility' => $eligibility['missing_requirements'][0] ?? 'Course completion criteria have not been fulfilled.',
+            ]);
+        }
+
+        $existingRequest = CertificateRequest::where('user_id', $user->id)
+            ->where('course_id', $course->id)
+            ->first();
+
+        if ($existingRequest && $existingRequest->isPending()) {
+            return $existingRequest;
+        }
+
+        $enrollment = $eligibility['enrollment'];
+
+        $certificateRequest = CertificateRequest::updateOrCreate(
+            [
+                'user_id' => $user->id,
+                'course_id' => $course->id,
+            ],
+            [
+                'enrollment_id' => $enrollment->id,
+                'status' => CertificateRequest::STATUS_PENDING,
+                'requested_at' => now(),
+                'reviewed_by' => null,
+                'reviewed_at' => null,
+                'rejection_reason' => null,
+            ]
+        );
+
+        $instructors = $course->instructors()->get();
+        if ($instructors->isEmpty() && $course->creator) {
+            $instructors = collect([$course->creator]);
+        }
+
+        foreach ($instructors as $instructor) {
+            $this->notificationDispatcher->send(
+                user: $instructor,
+                notification: new CertificateRequestSubmittedNotification($course, $user),
+                deduplicationKey: "cert_req_{$certificateRequest->id}_{$instructor->id}_{$certificateRequest->requested_at?->timestamp}",
+                eventType: 'certificate_request_submitted'
+            );
+        }
+
+        return $certificateRequest;
+    }
+
+    /**
+     * Approve a pending certificate request and issue the official certificate.
+     *
+     * @throws ValidationException
+     */
+    public function approveRequest(CertificateRequest $certificateRequest, User $reviewer): Certificate
+    {
+        return DB::transaction(function () use ($certificateRequest, $reviewer) {
+            $certificateRequest->update([
+                'status' => CertificateRequest::STATUS_APPROVED,
+                'reviewed_by' => $reviewer->id,
+                'reviewed_at' => now(),
+                'rejection_reason' => null,
+            ]);
+
+            return $this->issueCertificate($certificateRequest->user, $certificateRequest->course);
+        });
+    }
+
+    /**
+     * Reject a certificate request with feedback for the student.
+     */
+    public function rejectRequest(CertificateRequest $certificateRequest, User $reviewer, string $reason): CertificateRequest
+    {
+        $certificateRequest->update([
+            'status' => CertificateRequest::STATUS_REJECTED,
+            'reviewed_by' => $reviewer->id,
+            'reviewed_at' => now(),
+            'rejection_reason' => $reason,
+        ]);
+
+        $this->notificationDispatcher->send(
+            user: $certificateRequest->user,
+            notification: new CertificateRequestRejectedNotification($certificateRequest->course, $reason),
+            deduplicationKey: "cert_req_rej_{$certificateRequest->id}_{$certificateRequest->reviewed_at?->timestamp}",
+            eventType: 'certificate_request_rejected'
+        );
+
+        return $certificateRequest;
     }
 
     /**

@@ -21,6 +21,15 @@
                 </div>
 
                 <div class="flex flex-wrap items-center gap-3">
+                    <a
+                        href="{{ route('management.certificates.approvals') }}"
+                        class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-orange-200 bg-orange-50/70 text-xs font-semibold text-lb-orange hover:bg-orange-100 transition shadow-sm"
+                        title="Review and approve student certificate requests"
+                    >
+                        <i class="fas fa-award text-lb-orange" aria-hidden="true"></i>
+                        <span>Certificate Approvals</span>
+                    </a>
+
                     @if (auth()->user()->isAdmin())
                         <a
                             href="{{ route('management.users.approvals') }}"

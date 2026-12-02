@@ -39,6 +39,12 @@
     <!-- MAIN CONTENT -->
     <section class="py-8 sm:py-14 bg-lb-off-white min-h-[600px]">
         <div class="max-w-[1000px] mx-auto px-4 sm:px-6 space-y-8">
+            @if (session('success'))
+                <div class="p-4 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-sm flex items-start gap-3" role="status">
+                    <i class="fas fa-check-circle text-emerald-500 mt-0.5 shrink-0" aria-hidden="true"></i>
+                    <span>{{ session('success') }}</span>
+                </div>
+            @endif
 
             @if ($certificate)
                 <!-- ALREADY ISSUED BANNER -->
@@ -71,23 +77,47 @@
                         <i class="fas fa-file-pdf"></i> View & Print Certificate
                     </a>
                 </div>
-            @elseif ($eligibility['is_eligible'])
-                <!-- ELIGIBLE TO CLAIM BANNER -->
-                <div class="bg-gradient-to-r from-orange-50 to-amber-50 border-2 border-lb-orange/40 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6 shadow-md">
+            @elseif ($certificateRequest && $certificateRequest->isPending())
+                <!-- PENDING INSTRUCTOR APPROVAL BANNER -->
+                <div class="bg-amber-50 border-2 border-amber-200 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6 shadow-sm">
                     <div class="flex items-start gap-4">
-                        <div class="w-14 h-14 rounded-2xl bg-lb-orange text-white flex items-center justify-center text-2xl shrink-0 shadow">
-                            <i class="fas fa-trophy"></i>
+                        <div class="w-14 h-14 rounded-2xl bg-amber-500 text-white flex items-center justify-center text-2xl shrink-0 shadow">
+                            <i class="fas fa-user-clock"></i>
                         </div>
                         <div class="space-y-1">
-                            <span class="text-[11px] font-bold uppercase tracking-wider text-orange-800 bg-orange-200/60 px-2 py-0.5 rounded-full">
-                                100% Course Completed
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-800 bg-amber-200/60 px-2 py-0.5 rounded-full">
+                                Pending Instructor Approval
                             </span>
                             <h2 class="text-lg sm:text-xl font-bold text-neutral-900">
-                                You Are Eligible for Your Certificate!
+                                Certificate Request Submitted
                             </h2>
                             <p class="text-xs text-neutral-600">
-                                All curriculum lessons, graded assignments, and quizzes have been completed.
-                                Final Calculated Grade: <strong class="text-lb-orange">{{ number_format($eligibility['final_grade'], 1) }}%</strong>
+                                Requested on {{ ($certificateRequest->requested_at ?? $certificateRequest->created_at)->format('d M Y, h:i A') }}.
+                                Your course instructor will review your completion and approve your official certificate.
+                            </p>
+                        </div>
+                    </div>
+
+                    <span class="px-5 py-3 rounded-2xl bg-amber-100 text-amber-800 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 whitespace-nowrap">
+                        <i class="fas fa-hourglass-half"></i> Awaiting Review
+                    </span>
+                </div>
+            @elseif ($certificateRequest && $certificateRequest->isRejected() && $eligibility['is_eligible'])
+                <!-- REJECTED REQUEST BANNER -->
+                <div class="bg-rose-50 border-2 border-rose-200 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6 shadow-sm">
+                    <div class="flex items-start gap-4">
+                        <div class="w-14 h-14 rounded-2xl bg-rose-500 text-white flex items-center justify-center text-2xl shrink-0 shadow">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-rose-800 bg-rose-200/60 px-2 py-0.5 rounded-full">
+                                Request Returned
+                            </span>
+                            <h2 class="text-lg sm:text-xl font-bold text-neutral-900">
+                                Instructor Feedback on Your Certificate Request
+                            </h2>
+                            <p class="text-xs text-rose-800 font-medium">
+                                Reason: {{ $certificateRequest->rejection_reason ?? 'Please check with your course instructor.' }}
                             </p>
                         </div>
                     </div>
@@ -98,7 +128,39 @@
                             type="submit"
                             class="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-lb-orange hover:bg-lb-orange-hover text-white font-black text-xs sm:text-sm transition shadow-md flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer"
                         >
-                            <i class="fas fa-award"></i> Claim Certificate of Completion
+                            <i class="fas fa-redo"></i> Re-submit Certificate Request
+                        </button>
+                    </form>
+                </div>
+            @elseif ($eligibility['is_eligible'])
+                <!-- ELIGIBLE TO REQUEST BANNER -->
+                <div class="bg-gradient-to-r from-orange-50 to-amber-50 border-2 border-lb-orange/40 rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6 shadow-md">
+                    <div class="flex items-start gap-4">
+                        <div class="w-14 h-14 rounded-2xl bg-lb-orange text-white flex items-center justify-center text-2xl shrink-0 shadow">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-orange-800 bg-orange-200/60 px-2 py-0.5 rounded-full">
+                                100% Course Completed
+                            </span>
+                            <h2 class="text-lg sm:text-xl font-bold text-neutral-900">
+                                You Are Eligible to Request Your Certificate!
+                            </h2>
+                            <p class="text-xs text-neutral-600">
+                                All curriculum lessons, graded assignments, and quizzes have been completed.
+                                Final Calculated Grade: <strong class="text-lb-orange">{{ number_format($eligibility['final_grade'], 1) }}%</strong>.
+                                Submit your request for instructor approval.
+                            </p>
+                        </div>
+                    </div>
+
+                    <form action="{{ route('certificates.claim', $course) }}" method="POST">
+                        @csrf
+                        <button
+                            type="submit"
+                            class="w-full sm:w-auto px-6 py-3.5 rounded-2xl bg-lb-orange hover:bg-lb-orange-hover text-white font-black text-xs sm:text-sm transition shadow-md flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer"
+                        >
+                            <i class="fas fa-award"></i> Request Certificate Approval
                         </button>
                     </form>
                 </div>

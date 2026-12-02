@@ -3,6 +3,7 @@
 namespace App\Policies;
 
 use App\Models\Certificate;
+use App\Models\Course;
 use App\Models\User;
 
 class CertificatePolicy
@@ -31,6 +32,23 @@ class CertificatePolicy
     public function revoke(User $user, Certificate $certificate): bool
     {
         return $user->isAdmin();
+    }
+
+    /**
+     * Determine whether the user can approve or reject certificate requests for a course.
+     */
+    public function approveForCourse(User $user, Course $course): bool
+    {
+        if ($user->isAdmin()) {
+            return true;
+        }
+
+        if ($user->isInstructor()) {
+            return $course->instructors()->where('users.id', $user->id)->exists()
+                || (int) $course->created_by_user_id === (int) $user->id;
+        }
+
+        return false;
     }
 
     /**

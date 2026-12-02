@@ -6,6 +6,7 @@ use App\Models\Assignment;
 use App\Models\AssignmentSubmission;
 use App\Models\Category;
 use App\Models\Certificate;
+use App\Models\CertificateRequest;
 use App\Models\Course;
 use App\Models\CourseDeliveryOption;
 use App\Models\CourseSection;
@@ -246,14 +247,28 @@ class CertificateAndReviewTest extends TestCase
             'completed_at' => now(),
         ]);
 
-        // Eligibility view should now indicate ready to claim
+        // Eligibility view should now indicate ready to request approval
         $eligibilityResponse = $this->actingAs($this->studentA)->get(route('certificates.eligibility', $this->course));
         $eligibilityResponse->assertStatus(200);
-        $eligibilityResponse->assertSee('Claim Certificate of Completion');
+        $eligibilityResponse->assertSee('Request Certificate Approval');
 
-        // Claim Certificate
+        // Student submits certificate request (pending instructor approval)
         $claimResponse = $this->actingAs($this->studentA)->post(route('certificates.claim', $this->course));
-        $claimResponse->assertRedirect();
+        $claimResponse->assertRedirect(route('certificates.eligibility', $this->course));
+
+        $this->assertDatabaseHas('certificate_requests', [
+            'user_id' => $this->studentA->id,
+            'course_id' => $this->course->id,
+            'status' => CertificateRequest::STATUS_PENDING,
+        ]);
+        $this->assertDatabaseCount('certificates', 0);
+
+        $certRequest = CertificateRequest::where('user_id', $this->studentA->id)->firstOrFail();
+
+        // Course instructor approves the request
+        $approveResponse = $this->actingAs($this->instructor)
+            ->post(route('management.certificates.approve', $certRequest));
+        $approveResponse->assertRedirect();
 
         // Verify Certificate was created in database
         $this->assertDatabaseHas('certificates', [
@@ -261,6 +276,7 @@ class CertificateAndReviewTest extends TestCase
             'course_id' => $this->course->id,
             'is_revoked' => false,
         ]);
+        $this->assertEquals(CertificateRequest::STATUS_APPROVED, $certRequest->fresh()->status);
 
         $certificate = Certificate::where('user_id', $this->studentA->id)->first();
         $this->assertNotNull($certificate);
@@ -269,6 +285,74 @@ class CertificateAndReviewTest extends TestCase
 
         // Enrollment should be marked completed
         $this->assertEquals(Enrollment::STATUS_COMPLETED, $this->enrollmentA->fresh()->status);
+    }
+
+    /**
+     * Test unassigned instructor cannot approve and assigned instructor can reject with feedback.
+     */
+    public function test_instructor_authorization_and_rejection_flow_for_certificate_requests(): void
+    {
+        LessonProgress::create([
+            'user_id' => $this->studentA->id,
+            'course_id' => $this->course->id,
+            'lesson_id' => $this->lesson1->id,
+            'is_completed' => true,
+            'completed_at' => now(),
+        ]);
+        LessonProgress::create([
+            'user_id' => $this->studentA->id,
+            'course_id' => $this->course->id,
+            'lesson_id' => $this->lesson2->id,
+            'is_completed' => true,
+            'completed_at' => now(),
+        ]);
+        AssignmentSubmission::create([
+            'assignment_id' => $this->assignment->id,
+            'user_id' => $this->studentA->id,
+            'file_path' => 'submissions/proj1.zip',
+            'file_original_name' => 'proj1.zip',
+            'file_size_bytes' => 1024,
+            'file_mime_type' => 'application/zip',
+            'status' => AssignmentSubmission::STATUS_GRADED,
+            'points_awarded' => 90,
+            'submitted_at' => now(),
+        ]);
+        QuizAttempt::create([
+            'quiz_id' => $this->quiz->id,
+            'user_id' => $this->studentA->id,
+            'attempt_number' => 1,
+            'status' => QuizAttempt::STATUS_COMPLETED,
+            'score' => 85,
+            'total_marks' => 100,
+            'percentage' => 85.00,
+            'is_passed' => true,
+            'started_at' => now()->subMinutes(15),
+            'completed_at' => now(),
+        ]);
+
+        $this->actingAs($this->studentA)->post(route('certificates.claim', $this->course));
+        $certRequest = CertificateRequest::firstOrFail();
+
+        $otherInstructor = User::factory()->create(['email' => 'other.instructor@learnbuddy.lk']);
+        $otherInstructor->assignRole('instructor');
+
+        $this->actingAs($otherInstructor)
+            ->post(route('management.certificates.approve', $certRequest))
+            ->assertStatus(403);
+
+        $this->actingAs($this->instructor)
+            ->post(route('management.certificates.reject', $certRequest), [
+                'rejection_reason' => 'Pending physical lab sign-off.',
+            ])
+            ->assertRedirect();
+
+        $this->assertEquals(CertificateRequest::STATUS_REJECTED, $certRequest->fresh()->status);
+        $this->assertEquals('Pending physical lab sign-off.', $certRequest->fresh()->rejection_reason);
+        $this->assertDatabaseCount('certificates', 0);
+
+        // Student can re-submit request after rejection
+        $this->actingAs($this->studentA)->post(route('certificates.claim', $this->course));
+        $this->assertEquals(CertificateRequest::STATUS_PENDING, $certRequest->fresh()->status);
     }
 
     /**
@@ -315,8 +399,10 @@ class CertificateAndReviewTest extends TestCase
             'completed_at' => now(),
         ]);
 
-        // First claim
+        // First request + instructor approval
         $this->actingAs($this->studentA)->post(route('certificates.claim', $this->course));
+        $certRequest = CertificateRequest::firstOrFail();
+        $this->actingAs($this->instructor)->post(route('management.certificates.approve', $certRequest));
         $this->assertDatabaseCount('certificates', 1);
 
         $firstCertificate = Certificate::first();
