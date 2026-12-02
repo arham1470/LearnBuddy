@@ -71,6 +71,6 @@ RUN mkdir -p storage/framework/sessions storage/framework/views storage/framewor
 COPY docker/start.sh /usr/local/bin/start.sh
 RUN sed -i 's/\r$//' /usr/local/bin/start.sh && chmod +x /usr/local/bin/start.sh
 
-EXPOSE 10000
+EXPOSE 3000
 
 CMD ["/usr/local/bin/start.sh"]
