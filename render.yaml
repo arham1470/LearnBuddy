@@ -1,0 +1,86 @@
+services:
+  - type: web
+    name: learnbuddy
+    runtime: docker
+    branch: main
+    plan: free
+    healthCheckPath: /up
+    envVars:
+      - key: APP_NAME
+        value: LearnBuddy
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_KEY
+        sync: false
+      - key: APP_URL
+        sync: false
+      - key: APP_TIMEZONE
+        value: Asia/Colombo
+      - key: APP_CURRENCY
+        value: LKR
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: LOG_LEVEL
+        value: warning
+      - key: DB_CONNECTION
+        value: mysql
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        sync: false
+      - key: DB_DATABASE
+        sync: false
+      - key: DB_USERNAME
+        sync: false
+      - key: DB_PASSWORD
+        sync: false
+      - key: MYSQL_ATTR_SSL_CA
+        value: storage/certs/aiven-ca.pem
+      - key: MYSQL_ATTR_SSL_VERIFY_SERVER_CERT
+        value: "true"
+      - key: AIVEN_CA_CERT
+        sync: false
+      - key: SESSION_DRIVER
+        value: database
+      - key: CACHE_STORE
+        value: database
+      - key: QUEUE_CONNECTION
+        value: database
+      - key: FILESYSTEM_DISK
+        value: local
+      - key: RUN_MIGRATIONS
+        value: "true"
+      - key: MAILJET_API_KEY
+        sync: false
+      - key: MAILJET_API_SECRET
+        sync: false
+      - key: MAILJET_SENDER_EMAIL
+        sync: false
+      - key: PAYMENT_GATEWAY
+        value: payhere
+      - key: PAYHERE_SANDBOX
+        value: "true"
+      - key: PAYHERE_MERCHANT_ID
+        sync: false
+      - key: PAYHERE_MERCHANT_SECRET
+        sync: false
+      - key: PAYHERE_APP_ID
+        sync: false
+      - key: PAYHERE_APP_SECRET
+        sync: false
+      - key: LIVE_MEETING_PROVIDER
+        value: jitsi
+      - key: JITSI_DOMAIN
+        sync: false
+      - key: JITSI_APP_ID
+        sync: false
+      - key: JITSI_API_KEY_ID
+        sync: false
+      - key: JITSI_PRIVATE_KEY
+        sync: false
+      - key: JITSI_SECRET
+        sync: false
+      - key: JITSI_ROOM_PREFIX
+        value: learnbuddy
