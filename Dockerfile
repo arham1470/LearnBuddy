@@ -10,8 +10,8 @@ COPY resources ./resources
 COPY app ./app
 RUN npm run build
 
-# Stage 2: PHP 8.3 + Apache runtime
-FROM php:8.3-apache
+# Stage 2: PHP 8.4 + Apache runtime
+FROM php:8.4-apache
 
 # Install system dependencies and PHP extensions required by Laravel 13 & Filament 5
 RUN apt-get update && apt-get install -y --no-install-recommends \
